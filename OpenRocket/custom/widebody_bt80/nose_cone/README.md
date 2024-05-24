@@ -1,0 +1,1 @@
+Do not use support structure for post and socket
