@@ -86,7 +86,10 @@ My goal is to push the boundaries of what I can build and learn while sharing my
 **Project Name: Launch Pad**
 
   Description: A folding launch pad that provides a mobile launch pad to launch larger model rockets on. The launch rail can only launch the larger rockets with rail buttons installed, as the smaller rockets have to launch via a small launch rod, which I don't have. The launch pad will be able to fold up to 80 Degrees in both directions, while being made out of steel and aluminum to prioritize strength, heat resistance, and weight. 
-  
+
+  Status: Incomplete, Experimental, Planned
+
+---------------------
 
 🛠️ **Design Process**
 
@@ -106,9 +109,12 @@ Simulations & Stability Testing:
 ---------------------
 
 Prototyping & 3D Printing:
-  In my CAD software, I design a 1/8 or 1/12 scale model of the real thing (if i can, some rocket designs are too small to model) and test them to see if they work in the real world. 
+  In my CAD software, I design a 1/8 or 1/12 scale model of the real thing (if i can, some rocket designs are too small to model) and test them to see if they work in the real world. I did this with my experimental launch pad, and it helped me visualize what design changes I needed to make, such as leg placement and stability. For high stress parts on the rocket or other projects that need to have superior strength, heat resistance, and weight, I tend to use ABS. ABS is more durable and heat resistant than PLA, however it is slightly harder to print because it tends to warp and it requires a higher heating temperature to print. After printing, my dad helps me apply epoxy resin to strengthen the material and make it more heat resistant. 
 
-Assembly & Wiring
+---------------------
+
+Assembly & Wiring:
+  .
 
 Flight Testing
 
