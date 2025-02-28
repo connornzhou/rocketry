@@ -1,0 +1,179 @@
+**Model Rocketry Portfolio**
+
+Welcome to my model rocketry portfolio! This repository documents my journey in designing, building, and launching model rockets, along with the code, 3D printed parts, and analysis behind each project.
+
+👋 **About me:**
+My name is Connor, and I'm currently a freshman in high school that is looking to improve my rocketry hobby and share it with you! I live in the Greater Bay Area of California, and I am a proud member of the NAR. I often drive down to Hollister and Snow Ranch to launch with the community, attending launches during the school year when I can, and mainly work on rocketry projects in my free time or in the summer. I've been a NAR member for about two years, and I look to earn my J1 qualification to launch higher impulse motors. If you would like to collab on a rocketry project, or want inspiration for your own rocketry hobbies, feel free to look for my contact information at the bottom of the page.
+
+*DISCLAIMER: This page is meant as an introductory page to who I am, what I'm doing, and what I plan to do. I try to explain it in beginner terms for those who don't know their rocketry jargon, but some parts may seem more advanced than others. If so, just google it. 
+
+------------------------------
+
+🚀 **About This Portfolio**
+
+This portfolio is a journey in my hobby for model rocketry. It includes: 
+
+- Custom rocket designs
+
+- CAD models and 3D printed parts
+
+- Flight computer code and simulations
+
+- Data analysis and flight logs
+
+- Challenges, failures, and lessons learned
+
+My goal is to push the boundaries of what I can build and learn while sharing my process openly.
+
+🔑 **Skills & Tools**
+
+- CAD Design (Shap3r 3D, TINKERCAD)
+
+- 3D Printing (PLA, ABS, custom parts)
+
+- Flight Simulations (OpenRocket)
+
+- Electronics & Flight Computers (Raspberry PI, Arudino Circut Board)
+
+- Python code for data analysis
+
+- Aerodynamic Design Principles
+
+📂 **Project Index**
+
+**Project Name: AIM-120**
+
+  Description: An Estes build rocket that was one of the first rockets that I built, and has the capacity to go over 1000 FT with an E12-6 engine installed. It is a single stage rocket that is purely for entertainment and does not have the ability to carry payloads in flight.
+
+   Status: Inactive, Completed
+
+   ---------------------
+
+**Project Name: Custom-1 / Widebody BT80**
+
+   Description: Single-stage rocket with custom 3D printed nose cone and OpenRocket simulations. Modular design allows for payload loading, with flight computers (Arduino) and a built in camera on a Raspberry Pi which allows for in-flight recording. Large nylon parachute and reinforced engine casings allow for a increased payload weight and resistance to ground collisions.
+
+   Status: Active, Completed
+
+   ---------------------
+
+**Project Name: High-Flier XL**
+
+   Description: A single-stage rocket that was a Estes design, that included the capacity to go ove 1300 FT on an E-series engine, and is also unable to carry payloads as the body diameter of the rocket is too small to efficiently carry a payload while balancing the need for the rocket to go over a certain altitude.
+
+  Status: Crashed, Completed, Not Recovered
+
+   Failure Analysis: Brigantino Park, Hollister, *High wind speed*, Rocket launched successfully, however, strong winds carried the rocket over 400m away from the launchpad. Dense shrubbery and plants prevented the recovery of the rocket. 
+
+   ---------------------
+
+**Project Name: Starship**
+
+  Description: A dual stage rocket with a custom design, with a design that allows it to go over 1600 FT (estimated), and builds on the new, modular design incorporated with modern rockets. A screw cap similar to a screw or nut allows the pieces to interlock together and not separate while going over 180mph+. Rocket will include flight computer that allows it to record altitude, barometric pressure, direction (compass), location, and has an integrated battery and camera. Dual nylon chutes will catch the rocket on its fall, and most components will be 3D printed using an Ender Neo V3. 3D printed components benefit from increased strength, lighter weight, and more customization options than standardized manufactured components. 
+
+  Status: Incomplete, Experimental
+
+  ---------------------
+
+**Project Name: Payload Bay**
+
+  Description: Modular payload bay construction that includes 3D printed caps that slide into a clear plexiglass tube which provides a viewpoint for the camera to record the in-flight data from. Screw tips can be attached via an attachement that is either directly hooked to the shock cord/parachute lines, or a separate connecter piece which is anchored to the main rocket body.
+
+  Status: Active, Experimental
+
+  ---------------------
+
+**Project Name: Launch Pad**
+
+  Description: A folding launch pad that provides a mobile launch pad to launch larger model rockets on. The launch rail can only launch the larger rockets with rail buttons installed, as the smaller rockets have to launch via a small launch rod, which I don't have. The launch pad will be able to fold up to 80 Degrees in both directions, while being made out of steel and aluminum to prioritize strength, heat resistance, and weight. 
+  
+
+🛠️ **Design Process**
+
+Research & Sketching:
+  Research and sketching for the rockets goes very deep, and it mainly starts by either an idea or a reference from an image off of the internet. I use paper and pencil to sketch a rough draft of the proposed rocket on paper, and I add in features and design additions that are either required or contribute to the betterment of the rocket. After a day or so, I come back and look at the design, and edit features that would either be too drastic or wouldn't be able to be incorporated. Some features include advanced aerodynamic additions, safety features, and general improvements to the design. I will link images of these to the bottom of the page via Google Drive.
+
+---------------------
+
+CAD Modeling:
+  I mainly use Shapr3D and Tinkercad to do design most of my 3D printed parts because these platforms are fairly easy to use and I don't want to bother to learn how to use a new platform such as Fusion 360 or Onshape. However, they benefit from more advanced features, so I will try to learn them in the future. Once I design the part in the CAD space, I export the file as an STL. file and upload it to a slicer for it then to be exported into GCode. I use Sli3r as my slicer, which helps to add additional support material and helps me visualize how my part will end up printing in the 3d printer. Using CAD is very beneficial as I can customize my parts to be anything I want, and not have to conform to certain standards such as a specific diameter size or shape. 
+
+---------------------
+
+Simulations & Stability Testing:
+  I use OpenRocket for the simulation and stability testing, as it provides a reliable foundation for me to test certain designs after they leave the rough draft stage. It also provides simulation software that plots the data of the rocket launch, like Apogee, Launch Velocity, G-Force, Speed, Altitude, Impulse burn, and wind speed. The design of the rocket can be edited with the software, which allows me to plot and simulate what the rocket would behave like if I added a certain component or weight component without actually having to launch the rocket. This helps me so much as I can instantly edit my designs without actually having to build them yet.
+
+---------------------
+
+Prototyping & 3D Printing:
+  In my CAD software, I design a 1/8 or 1/12 scale model of the real thing (if i can, some rocket designs are too small to model) and test them to see if they work in the real world. 
+
+Assembly & Wiring
+
+Flight Testing
+
+Data Collection & Analysis
+
+📊 **Flight Logs**
+
+Flight logs are included in each project's folder with:
+
+Launch conditions
+
+Altitude data
+
+Flight computer telemetry
+
+Observations and outcomes
+
+🔬 **Analysis & Results**
+
+For each flight, I compare predicted vs. actual performance using simulation data and real telemetry.
+
+Project
+
+Predicted Altitude
+
+Actual Altitude
+
+Notes
+
+Alpha
+
+300m
+
+285m
+
+Slight weather drift
+
+Beta
+
+450m
+
+TBD
+
+First dual deployment test pending
+
+💡 **Lessons Learned**
+
+Every failure is a step forward. I document mistakes and how I solve them, from unstable designs to electronics failures.
+
+🎯 **Future Goals**
+
+Build a competition capable TARC Rocket
+
+Develop more custom parts specifically designed for my rockets
+
+Achieve a 1km altitude flight
+
+📷 **Media & Videos**
+
+Project Videos: Will upload from Google Drive
+
+**Connect**
+
+Feel free to reach out if you're into rocketry or want to collaborate!
+
+Email: connornzhou@gmail.com
+GitHub: connornzhou
+
