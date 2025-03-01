@@ -1,11 +1,37 @@
 Control box
 
-The control box will act as our mobile command center, as when our launch pad holds the rocket, it is virtually impossible for us to launch rocket without a safe means to do so. The box will have a multitude of switches, that includes a safety key, safety switch, kill switch, and a launch button. Light indicators include the power, armed, and safe light. 
+Status: Planned, experimental
 
+The control box will act as our mobile command center, as when our launch pad holds the rocket, it is virtually impossible for us to launch rocket without a safe means to do so. The box will have a multitude of switches, that includes a safety key, kill switch, and a launch button. Light indicators include the power, armed, launch abort, and safe light. 
+
+-----------------------------------------
+
+PHYSICAL INPUTS:
 
 Safety key:
-  This provides a level of security that only lets us launch because the key completes the circuit that is inside the box, and if the launch button is pressed, it will 
+  This provides a level of security that only lets us launch because the key completes the circuit that is inside the box, and if the launch button is pressed, it will complete the circuit and send an electrical signal to launch the rocket. The safety key will be a physical key that is inserted into a keyhole that completes the circuit. 
+
+Kill switch:
+  This is a redundant backup, which is necessary to break the circuit if something were to go wrong with the launch. It immediately disconnects the circuit and prevents the launch button from being pressed, with a motor actuated servo to physically stop the button. If the safety key was inserted and the launch button was accidentally pressed, there would be a three second countdown before the launch would actually happen, giving us a chance to abort the launch. 
+
+Launch button:
+  The main launch button is a big red button that will lauch the rocket if the safety key is inserted, with a three-second delay to trigger the kill switch if an accidental launch is caused. There will be pneumatic actuator under the button to physically stop the btton from being pressed if the kill switch is triggered, and the LAUNCH ABORT light will come on if the kill switch is activated.
+
+-----------------------------------------
+
+LIGHTS:
+
+Power light:
+  The power light indicates if power is being given to the box via a battery located inside the box. If power were to be disconnected, the power light would turn off and therefore make the rocket grounded.
+
+Safe light:
+  When power is connected to the control hub, the safe and power lights will come on, depending if the safety key is already in the keyhole. Since the key should not be inserted yet, the safe and power lights will both activate. Once the safety key is inserted, the safety light will turn off, indicating that the rocket is ready to launch. 
+
+Armed light:
+  The armed light would signal if the safety key were in place and the rocket is ready to be launched. Once the launch button is pressed, the armed light will blink three times in accordance with each second. This is a reminder that the kill switch can be activated at any point. 
+
+Launch Abort light:
+  The launch abort light will ONLY come on if the kill switch is activated, and the safety light will start to rapidly blink for a reminder to remove the safety key from the box. The launch button will lock and the rocket will remain on the ground until it will launch again. 
 
 
-
-***UNFINSIHED, IN PROGRESS***
+-----------------------------------------
