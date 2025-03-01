@@ -174,9 +174,13 @@ Develop more custom parts specifically designed for my rockets
 
 Achieve a 1km altitude flight
 
+---------------------
+
 📷 **Media & Videos**
 
 Project Videos: Will upload from Google Drive
+
+---------------------
 
 **Connect**
 
