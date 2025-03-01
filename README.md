@@ -3,9 +3,11 @@
 Welcome to my model rocketry portfolio! This repository documents my journey in designing, building, and launching model rockets, along with the code, 3D printed parts, and analysis behind each project.
 
 👋 **About me:**
-My name is Connor, and I'm currently a freshman in high school that is looking to improve my rocketry hobby and share it with you! I live in the Greater Bay Area of California, and I am a proud member of the NAR. I often drive down to Hollister and Snow Ranch to launch with the community, attending launches during the school year when I can, and mainly work on rocketry projects in my free time or in the summer. I've been a NAR member for about two years, and I look to earn my J1 qualification to launch higher impulse motors. If you would like to collab on a rocketry project, or want inspiration for your own rocketry hobbies, feel free to look for my contact information at the bottom of the page.
+My name is Connor, and I'm currently a freshman in high school that is looking to improve my rocketry hobby and share it with you! I live in the Greater Bay Area of California, and I am a proud member of the NAR. I often drive down to Hollister and Snow Ranch to launch with the community, attending launches during the school year when I can, and mainly work on rocketry projects in my free time or in the summer. I've been a NAR member for about two years, and have an estimated 30 launches under my belt. I look to earn my J1 qualification to launch higher impulse motors. If you would like to collab on a rocketry project, or want inspiration for your own rocketry hobbies, feel free to look for my contact information at the bottom of the page.
 
 *DISCLAIMER: This page is meant as an introductory page to who I am, what I'm doing, and what I plan to do. I try to explain it in beginner terms for those who don't know their rocketry jargon, but some parts may seem more advanced than others. If so, just google it. 
+
+I also added some/most of the stuff in this repository from another account, which is under @zhouleon. I will publish new content from my current account.
 
 ------------------------------
 
@@ -43,7 +45,7 @@ My goal is to push the boundaries of what I can build and learn while sharing my
 
 **Project Name: AIM-120**
 
-  Description: An Estes build rocket that was one of the first rockets that I built, and has the capacity to go over 1000 FT with an E12-6 engine installed. It is a single stage rocket that is purely for entertainment and does not have the ability to carry payloads in flight.
+  Description: An Estes build rocket that was one of the first rockets that I built, and has the capacity to go over 1000 FT with an E12-6 engine installed. It is a single stage rocket that is purely for entertainment and does not have the ability to carry payloads in flight. 
 
    Status: Inactive, Completed
 
@@ -77,7 +79,7 @@ My goal is to push the boundaries of what I can build and learn while sharing my
 
 **Project Name: Payload Bay**
 
-  Description: Modular payload bay construction that includes 3D printed caps that slide into a clear plexiglass tube which provides a viewpoint for the camera to record the in-flight data from. Screw tips can be attached via an attachement that is either directly hooked to the shock cord/parachute lines, or a separate connecter piece which is anchored to the main rocket body.
+  Description: Modular payload bay construction that includes 3D printed caps that slide into a clear plexiglass tube which provides a viewpoint for the camera to record the in-flight data from. Screw tips can be attached via an attachement that is either directly hooked to the shock cord/parachute lines, or a separate connecter piece which is anchored to the main rocket body. Payload bay has the capacity to hold items that are only about 1 - 2 inches in diameter, with a length limit of 7 inches. While it may not seem like much, it is plently of space to include the flight computer and instruments that are carried onboard the rocket.
 
   Status: Active, Experimental
 
@@ -85,9 +87,17 @@ My goal is to push the boundaries of what I can build and learn while sharing my
 
 **Project Name: Launch Pad**
 
-  Description: A folding launch pad that provides a mobile launch pad to launch larger model rockets on. The launch rail can only launch the larger rockets with rail buttons installed, as the smaller rockets have to launch via a small launch rod, which I don't have. The launch pad will be able to fold up to 80 Degrees in both directions, while being made out of steel and aluminum to prioritize strength, heat resistance, and weight. 
+  Description: A folding launch pad that provides a mobile launch pad to launch larger model rockets on. The launch rail can only launch the larger rockets with rail buttons installed, as the smaller rockets have to launch via a small launch rod, which I don't have. The launch pad will be able to fold up to 80 Degrees in both directions, while being made out of steel and aluminum to prioritize strength, heat resistance, and weight. Stainless steel blast deflector diverts excess exhaust from the rocket engine away from the launch pad, while shielding sensitive equipment underneath the pad. Some equipment include wires, sensors, and batteries to power the ignition mechanism.
 
   Status: Incomplete, Experimental, Planned
+
+---------------------
+
+**Project Name: Control Box**
+
+  Description: The control box is a box with wires leading from the launch pad which is about 50 FT away, and is a control hub for the launch of the rocket. It controls all aspects of the rocket launch, such as energy state, safeties, launch, abort, and a kill-switch to prevent damage to the rocket and surroundings nearby. The control box is essentially a big switch, as multiple connected lines will trigger certain LEDS that light up and indicate things such as "safety off" or "safety on". 
+
+  Status: Planned, Experimental
 
 ---------------------
 
@@ -114,11 +124,19 @@ Prototyping & 3D Printing:
 ---------------------
 
 Assembly & Wiring:
-  .
+  Assembly of the rockets is usually with bought tubes, parachutes, shock cords, and engines. However, the rest of the components are custom manufactured with 3D printed parts and reused parts from previous rockets. Wood glue is used to hold most components together, as it is incredibly strong and only a little glue is needed to form a strong bond with the rocket and specific component(s). However, aerodynamic surfaces such as fins and outer rail buttons are reinforced with super glue and baking powder, which forms an even stronger bond and (hopefully) prevents breaking / shattering if rocket is to crash. Having a flight computer determine the angles of certain fins is too advanced for me right now, but the computer is in its own compartment located right under the nose. It is a separate module that is reinforced with a 3D spine that prevents compression if the rocket is to experience a crash. 
 
-Flight Testing
+---------------------
 
-Data Collection & Analysis
+Flight Testing:
+  Testing is conducted in the simulator and in the field with OpenRocket(sim) and launches at Hollister and Snow Ranch. Due to strict NAR regulations, protocol prevents us from testing in our backyard or in the local mountains. Most tests are performed in the OpenRocket simulator, with some final tests occurring as we actually launch at Hollister or Snow Ranch. For example, on the WideBody BT80, we travelled to Hollister and launched, only to find out that the engine section was not reinforced enough, and the rocket crashed. The crash damaged the nose, body, fins, engine section, and payload module. The rocket is currently ready to launch, just not with the module.
+
+---------------------
+
+Data Collection & Analysis:
+  Due to the recent introduction of the flight computer and limited launches due to the school year and other plans, data collection & analysis has only occured on three flights so far. All were in the WideBody BT80 as it is the only one in our inventory that has the power and capacity to bring a flight module during a launch. Two launches occured in 2023, with a single one occurring in 2024. I started failure analysis back in 2024, and I plan to do one every single launch, even if nothing went wrong.
+
+---------------------
 
 📊 **Flight Logs**
 
