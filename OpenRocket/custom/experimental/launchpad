@@ -1,0 +1,46 @@
+Launch Rail
+
+- [x] Central stand (Will compliment and be part of swinging mechanism)
+- [x] Swinging mechanism (Have yet to find one, but will align with the holes on the legs and swing to allow the rail to tip towards user)
+- [x] H-rail
+- [x] Blast shield
+- [x] Rail
+- [x] Legs
+
+
+*Bottom part will be separate, formed from an H-rail and will detach from the main launch rail, to ease storage and transportation issues. Launch rail will slide into an 3D printed holder that will allow the rail to be detached and re-fitted with other pieces of hardware.
+
+￼
+
+
+Pros & Cons: 
+
+1. Stress on Folding Mechanism: To address the stress concentrated on the folding rods, materials with high tensile strength and durability will be used. Reinforcing the rods with an additional support system, such as brackets or gussets, to help evenly distribute the stress. 
+2. Fabrication of Blast Shield Angle: To ease the fabrication of the blast shield angle I will utilize computer-aided design (CAD) software to precisely plan and visualize the angle. Alternatively, modular components that can be assembled to form the desired angle will simplify the manufacturing process.
+3. Weight Management: To address the issue of weight due to the lack of disassembly, the use of lightweight yet sturdy materials such as aluminum alloys or carbon fiber composites can be explored. Additionally, designing the structure in a way that allows for modular assembly will enable easier transportation and handling without compromising the structural integrity.
+
+  
+
+Blue: Extruded aluminum launch rail that will sit on top of the central mechanism that will provide a stable point for the rocket to lift off on. Dual ultrasonic sensors mounted vertically on the rail serve as telemetry and provide a launch failsafe if other systems fail.
+
+Yellow: Metal u-channel that the launch rail will sit inside of, allowing the launch rail to fold down so the rocket can be easily mounted onto the rail. The launch rail will be permanently attached to the metal u-channel with screws and side-mounted brackets, so it will be inconvenient and difficult to remove. However, about half of the launch rail will fold in half because at full length, it will be over 7 feet long. 
+
+Orange: The blast shield will also permanently attach to the metal u-channel of the launch rail, and this will provide protection for the rest of the launch rail and sensitive telemetry located beneath it. It is designed to deflect the hot exhaust gasses of the rocket upon launch, and will be made out of a light, thin, and heat resistant metal such as aluminum or stainless steel. 
+
+Green: The rotating / pivoting mechanism will be made out of two, sturdy pieces of steel or aluminum with two vertically-stacked holes in each piece, which will align with the other. This forms a pivot mechanism in which two metal rods will slide into the holes, which will align with holes in the metal u-channel, so if one rod is removed, the entire mechanism can pivot forward or backwards at an angle of up to 90 degrees. To ensure that the twin base mechanism doesn’t bend or flex, there will be up to two pieces of metal on the outside of the structure that will hold it in place, which is aligned with the base structure.
+
+Red: The base will be made out of hollow pieces of rectangular steel or aluminum, which serves as a strong yet lightweight base, which will benefit storage and transportation of the launch stand. Simplification of the base was made by removing the outermost bars and extending the inner bars which directly hold the rotating mechanism. The design change was made so that it would provide the same function while having less weight, improving building costs, and improving design simplification.
+
+Magenta: The block of steel at the end of the base is meant to catch or hold the launch rail when it folds down so that the rocket is easily mounted. It is possible that there will be an angle attached to the block so that the rail doesn’t have to fold all 90 degrees, and only a little bit.
+
+Black: The solid steel rods will hold the mechanism together, will a block at one end to prevent the rods from sliding out, and the lowermost one will slide out so that the rail is able to rotate and the rocket will then be mounted.
+
+
+
+
+
+
+Images:
+
+https://drive.google.com/file/d/1ywmkU66LgeZvEDG9fIC0XOel9Fbm--OO/view?usp=share_link
+https://drive.google.com/file/d/1LRQRhHXwWX4fe_IdP-Y3nr9Pe53mbL83/view?usp=share_link
