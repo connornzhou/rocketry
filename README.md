@@ -142,45 +142,29 @@ Data Collection & Analysis:
 
 Flight logs are included in each project's folder with:
 
-Launch conditions
+- Launch conditions
 
-Altitude data
+- Altitude data
 
-Flight computer telemetry
+- Flight computer telemetry
 
-Observations and outcomes
+- Observations and outcomes
+
+- Speed and outside forces
+
+- Impulse Time
 
 🔬 **Analysis & Results**
 
-For each flight, I compare predicted vs. actual performance using simulation data and real telemetry.
+For each flight, I compare predicted vs. actual performance using simulation data and real telemetry. In all of the three launches with recorded documentation, it shows OpenRocket sims are very similar to the actual events, timing, and forces acting on the rocket. For the 2023/07/22 Launch, it recorded that the altitude and barometric readings were non-usable due to a sensor calibration error, but was later fixed for the 2024/04/29 launch. Future launches and recordings will be logged under the documentation folder.
 
-Project
-
-Predicted Altitude
-
-Actual Altitude
-
-Notes
-
-Alpha
-
-300m
-
-285m
-
-Slight weather drift
-
-Beta
-
-450m
-
-TBD
-
-First dual deployment test pending
+---------------------
 
 💡 **Lessons Learned**
 
-Every failure is a step forward. I document mistakes and how I solve them, from unstable designs to electronics failures.
+Every failure is a step forward. I document mistakes and how I solve them, from unstable designs to electronics failures. I constantly strive to improve my rocketry hobby, from design, documentation, experimentation, and future projects. I would be extremely glad if someone joined me on my rocketry journey, and I could further improve and explore my hobby with them.
+
+---------------------
 
 🎯 **Future Goals**
 
