@@ -103,37 +103,44 @@ My goal is to push the boundaries of what I can build and learn while sharing my
 
 🛠️ **Design Process**
 
-Research & Sketching:
+**Research & Sketching:**
+
   Research and sketching for the rockets goes very deep, and it mainly starts by either an idea or a reference from an image off of the internet. I use paper and pencil to sketch a rough draft of the proposed rocket on paper, and I add in features and design additions that are either required or contribute to the betterment of the rocket. After a day or so, I come back and look at the design, and edit features that would either be too drastic or wouldn't be able to be incorporated. Some features include advanced aerodynamic additions, safety features, and general improvements to the design. I will link images of these to the bottom of the page via Google Drive.
 
 ---------------------
 
-CAD Modeling:
+**CAD Modeling:**
+
   I mainly use Shapr3D and Tinkercad to do design most of my 3D printed parts because these platforms are fairly easy to use and I don't want to bother to learn how to use a new platform such as Fusion 360 or Onshape. However, they benefit from more advanced features, so I will try to learn them in the future. Once I design the part in the CAD space, I export the file as an STL. file and upload it to a slicer for it then to be exported into GCode. I use Sli3r as my slicer, which helps to add additional support material and helps me visualize how my part will end up printing in the 3d printer. Using CAD is very beneficial as I can customize my parts to be anything I want, and not have to conform to certain standards such as a specific diameter size or shape. 
 
 ---------------------
 
-Simulations & Stability Testing:
+**Simulations & Stability Testing:**
+
   I use OpenRocket for the simulation and stability testing, as it provides a reliable foundation for me to test certain designs after they leave the rough draft stage. It also provides simulation software that plots the data of the rocket launch, like Apogee, Launch Velocity, G-Force, Speed, Altitude, Impulse burn, and wind speed. The design of the rocket can be edited with the software, which allows me to plot and simulate what the rocket would behave like if I added a certain component or weight component without actually having to launch the rocket. This helps me so much as I can instantly edit my designs without actually having to build them yet.
 
 ---------------------
 
-Prototyping & 3D Printing:
+**Prototyping & 3D Printing:**
+
   In my CAD software, I design a 1/8 or 1/12 scale model of the real thing (if i can, some rocket designs are too small to model) and test them to see if they work in the real world. I did this with my experimental launch pad, and it helped me visualize what design changes I needed to make, such as leg placement and stability. For high stress parts on the rocket or other projects that need to have superior strength, heat resistance, and weight, I tend to use ABS. ABS is more durable and heat resistant than PLA, however it is slightly harder to print because it tends to warp and it requires a higher heating temperature to print. After printing, my dad helps me apply epoxy resin to strengthen the material and make it more heat resistant. 
 
 ---------------------
 
-Assembly & Wiring:
+**Assembly & Wiring:**
+
   Assembly of the rockets is usually with bought tubes, parachutes, shock cords, and engines. However, the rest of the components are custom manufactured with 3D printed parts and reused parts from previous rockets. Wood glue is used to hold most components together, as it is incredibly strong and only a little glue is needed to form a strong bond with the rocket and specific component(s). However, aerodynamic surfaces such as fins and outer rail buttons are reinforced with super glue and baking powder, which forms an even stronger bond and (hopefully) prevents breaking / shattering if rocket is to crash. Having a flight computer determine the angles of certain fins is too advanced for me right now, but the computer is in its own compartment located right under the nose. It is a separate module that is reinforced with a 3D spine that prevents compression if the rocket is to experience a crash. 
 
 ---------------------
 
-Flight Testing:
+**Flight Testing:**
+
   Testing is conducted in the simulator and in the field with OpenRocket(sim) and launches at Hollister and Snow Ranch. Due to strict NAR regulations, protocol prevents us from testing in our backyard or in the local mountains. Most tests are performed in the OpenRocket simulator, with some final tests occurring as we actually launch at Hollister or Snow Ranch. For example, on the WideBody BT80, we travelled to Hollister and launched, only to find out that the engine section was not reinforced enough, and the rocket crashed. The crash damaged the nose, body, fins, engine section, and payload module. The rocket is currently ready to launch, just not with the module.
 
 ---------------------
 
-Data Collection & Analysis:
+**Data Collection & Analysis:**
+
   Due to the recent introduction of the flight computer and limited launches due to the school year and other plans, data collection & analysis has only occured on three flights so far. All were in the WideBody BT80 as it is the only one in our inventory that has the power and capacity to bring a flight module during a launch. Two launches occured in 2023, with a single one occurring in 2024. I started failure analysis back in 2024, and I plan to do one every single launch, even if nothing went wrong.
 
 ---------------------
