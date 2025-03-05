@@ -189,6 +189,11 @@ Project Videos: Will upload from Google Drive
 
 ---------------------
 
+🙌 **Goals**
+
+The entire point of this repository is to share rocketry with the world, and having open source collaboration with collaborators all over the web. The information on this repository is for everyone to use and copy for their own studies. Look to the GPL-2.0 License for more information. Thank you!
+
+---------------------
 **Connect**
 
 Feel free to reach out if you're into rocketry or want to collaborate!
