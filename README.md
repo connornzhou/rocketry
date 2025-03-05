@@ -35,7 +35,7 @@ My goal is to push the boundaries of what I can build and learn while sharing my
 
 - Flight Simulations (OpenRocket)
 
-- Electronics & Flight Computers (Raspberry PI, Arudino Circut Board)
+- Electronics & Flight Computers (Raspberry PI, Arudino Circuit Board)
 
 - Python code for data analysis
 
