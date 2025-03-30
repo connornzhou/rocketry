@@ -4,3 +4,7 @@
 03/19/2025: Design updated CAD models for existing rockets
 03/22/2025: Create outline of entire rocket for new project
 03/23/2025: Print fins for new rocket codenamed "Dragon V1"
+03/23/2025: Iterate version of fins to balance the stability caliber of the rockte
+03/28/2025: Work on L1 Certification Rocket
+03/29/2025: Remove certain parts from rocket design such as canards to simplify building process
+03/30/2025: Adapt BT-80 Nose Cone from previous rocket and scale down to fit Dragon V1
