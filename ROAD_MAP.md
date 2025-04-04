@@ -8,3 +8,5 @@
 03/28/2025: Work on L1 Certification Rocket
 03/29/2025: Remove certain parts from rocket design such as canards to simplify building process
 03/30/2025: Adapt BT-80 Nose Cone from previous rocket and scale down to fit Dragon V1
+04/01/2025: Design and print BT70 Nose Cone and Tube Coupler
+04/03/2025: Nose print was good, however coupler is too small, will redo with bayonet locking system
