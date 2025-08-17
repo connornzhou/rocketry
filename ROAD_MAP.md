@@ -10,3 +10,6 @@
 03/30/2025: Adapt BT-80 Nose Cone from previous rocket and scale down to fit Dragon V1
 04/01/2025: Design and print BT70 Nose Cone and Tube Coupler
 04/03/2025: Nose print was good, however coupler is too small, will redo with bayonet locking system
+08/15/2025: Continued print on rest of rocket components, with successful print on many components except for payload sled and engine ring tube, which will have to be reprinted as soon as printer is fixed. Printer ran into non-stick issues so new bed has to be ordered and printer to be recalibrated
+08/16/2025: Schoolwork and robotics club has limited rocketry to only the weekends and when I have time over school, will continue to update github repo with 3d prints and stl. files
+08/17/2025: Document failure analysis of sled and the ejection of the engine housing mid-flight during 2024 launch
