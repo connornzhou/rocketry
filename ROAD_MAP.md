@@ -13,3 +13,4 @@
 08/15/2025: Continued print on rest of rocket components, with successful print on many components except for payload sled and engine ring tube, which will have to be reprinted as soon as printer is fixed. Printer ran into non-stick issues so new bed has to be ordered and printer to be recalibrated
 08/16/2025: Schoolwork and robotics club has limited rocketry to only the weekends and when I have time over school, will continue to update github repo with 3d prints and stl. files
 08/17/2025: Document failure analysis of sled and the ejection of the engine housing mid-flight during 2024 launch
+08/17/2025: Plans to implement a sloped engine tube to accomodate the fitting on the industrial-manufactured 3d locking ring to hold the engine during flight.
