@@ -43,6 +43,10 @@ My goal is to push the boundaries of what I can build and learn while sharing my
 
 📂 **Project Index**
 
+**Valuable Designs/Contributions**
+
+Some of the best inventions that are vital to the 3d print of the rocket is the 3d printed screw system, which is essentially a screw and a socket, which allows for the modular build of rockets while having a relatively easy build. As you know, 3D printed parts are crucial to the rocket as it helps save cost and effort as it is much easier to print and customize the exact part we need, instead of having to buy it at a third party retailer. 
+
 **Project Name: AIM-120**
 
   Description: An Estes build rocket that was one of the first rockets that I built, and has the capacity to go over 1000 FT with an E12-6 engine installed. It is a single stage rocket that is purely for entertainment and does not have the ability to carry payloads in flight. 
