@@ -14,3 +14,5 @@
 08/16/2025: Schoolwork and robotics club has limited rocketry to only the weekends and when I have time over school, will continue to update github repo with 3d prints and stl. files
 08/17/2025: Document failure analysis of sled and the ejection of the engine housing mid-flight during 2024 launch
 08/17/2025: Plans to implement a sloped engine tube to accomodate the fitting on the industrial-manufactured 3d locking ring to hold the engine during flight.
+08/18/2025: Refining the github repo to display all 3d prints, cad designs, and projects neatly
+08/21/2025: Created a notes folder to document all of my plans/ideas for future use
