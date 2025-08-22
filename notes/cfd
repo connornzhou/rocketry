@@ -1,0 +1,7 @@
+CFD or computational fluid dynamics is a way for me to see and experiment with different types of nose cone and rocket designs. The cfd software that I use is called baram-mesh and baram-flow, which basically first creates a boundary area for the mesh outline of the rocket/part. It then custom wraps the part in something called a boundary layer and then meshes it together so the air/fluid flow can be modeled in baram-flow.
+
+Disadvantages of the software are the fact that the software fits a very niche part of people, and the instruction/guide manuals are not very detailed, so a lot of problem-solving has to be done manually. 
+
+While using AI in things such as school and work is generally discouraged, I sometimes use AI to help me understand what is exactly happening in certain software that I don't have a 100% understanding on. Google's AI Mode is especially helpful understanding how to use baram-mesh and baram-flow when I first started and when I have problems on something.
+
+However, the benefits of the software are that I am able to document and simulate the types of simulations that I am seeing inside the software. 
