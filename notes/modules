@@ -1,0 +1,13 @@
+Rockets are designed with modularity in mind, with certain parts of rocket being able to assemble/disassemble and repairability. 
+
+Ease of iteration allows us to swap out nose cones, fins, and certain sections of rocket without having to fully disassemble the entire thing. Inputting this into baram-flow (cfd sim) we can simulate the different iterations of rocket assembly so that it is easy to swap/replace parts onto the actual rocket from simulations.
+
+Repairability is easy because 3d printed parts that either break or crack can easily be reprinted, with screws eliminating the need for strong bonding materials such as glue or epoxy.
+
+Possibility of printing sloped engine ring tube to allow for the fitting of industrial grade engine tube ring assembly as a custom engine tube ring has the possibility for failing at a critcial moment.
+
+Screws provide modularity and ability to:
+- custom fit lots of attachment to rocket
+- test different configurations
+- repair easily
+- still providing strong bonding strength without the material sticking to everything such as glue
