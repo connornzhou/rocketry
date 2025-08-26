@@ -16,3 +16,5 @@
 08/17/2025: Plans to implement a sloped engine tube to accomodate the fitting on the industrial-manufactured 3d locking ring to hold the engine during flight.
 08/18/2025: Refining the github repo to display all 3d prints, cad designs, and projects neatly
 08/21/2025: Created a notes folder to document all of my plans/ideas for future use
+08/25/2025: Bought new 3d printer bed since the last one had clorox used on it that wiped away all of the adhesive, so the 3d prints not longer stuck onto the bed. Payload should be done printing then the sloped down engine nozzle will then be fabricated and printed.
+08/25/2025: Logging all of the previous 3d designs into the notes and projects folder, with emphasis on clean organization and full documentation.
