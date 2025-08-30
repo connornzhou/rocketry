@@ -20,3 +20,4 @@
 08/25/2025: Logging all of the previous 3d designs into the notes and projects folder, with emphasis on clean organization and full documentation.
 08/30/2025: New 3D printing bed allows for all the designs to stick to the bed, and now we can start designing more parts for the rocket, and getting around the problem of a faulty payload cad and a engine tube misfit. 
 08/30/2025: CFD Folder will also get updated with latest cfd images and designs, along with drag coefficient calculations and designs. Also updating read.me for better navigation.
+08/30/2025: Updating model rocket names in repository to: blackbird, nightfury, and stratos, however changing names of the directories will be hard, so the directory names will stay the same but the actual name of the rocket will be changed
