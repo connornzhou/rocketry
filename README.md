@@ -9,6 +9,8 @@ My name is Connor, and I'm currently a sophomore in high school that is looking 
 
 I also added some/most of the stuff in this repository from another account, which is under @zhouleon. I will publish new content from my current account.
 
+*Under the projects tab (proj), you will be able to find the descriptions for each part with the word "overview" in the title.
+
 ------------------------------
 
 🚀 **About This Portfolio**
@@ -29,15 +31,17 @@ My goal is to push the boundaries of what I can build and learn while sharing my
 
 🔑 **Skills & Tools**
 
-- CAD Design (Shap3r 3D, TINKERCAD)
+- CAD Design (Shap3r 3D, TINKERCAD, Autodesk Fusion, Onshape)
+
+- 3D Print Slicer (PrusaSlicer, Sli3r)
 
 - 3D Printing (PLA, ABS, custom parts)
 
-- Flight Simulations (OpenRocket)
+- Flight & CFD Simulations (OpenRocket, Baram-Flow, Baram-Mesh)
 
 - Electronics & Flight Computers (Raspberry PI, Arudino Circuit Board)
 
-- Python code for data analysis
+- Python & Javascript code for data analysis
 
 - Aerodynamic Design Principles
 
@@ -80,6 +84,8 @@ Some of the best inventions that are vital to the 3d print of the rocket is the 
   Status: Incomplete, Experimental
 
   ---------------------
+
+**Project Name: Bloodhawk**
 
 **Project Name: Payload Bay**
 
