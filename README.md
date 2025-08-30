@@ -45,6 +45,8 @@ My goal is to push the boundaries of what I can build and learn while sharing my
 
 - Aerodynamic Design Principles
 
+---------------------  
+
 📂 **Project Index**
 
 **Valuable Designs/Contributions**
@@ -53,7 +55,7 @@ Some of the best inventions that are vital to the 3d print of the rocket is the 
 
 **Project Name: AIM-120**
 
-  Description: An Estes build rocket that was one of the first rockets that I built, and has the capacity to go over 1000 FT with an E12-6 engine installed. It is a single stage rocket that is purely for entertainment and does not have the ability to carry payloads in flight. 
+  Description: An Estes build rocket that was one of the first rockets that I built. It is a single stage rocket that is purely for entertainment and does not have the ability to carry payloads in flight. Colored a striking blue and silver color, it represents a small-scale model of one of the best missles the US Air Force has to offer. While this rocket is unable to carry a payload, do not let that bring down its reputation, as it is powerful enough to soar to over 1000 FT with an E12-6 engine installed. This rocket is not a rocket that is capable of carrying scientific equipment into the atmosphere, but brings "oohs" and "ahs" from the crowd as it launches with fury.
 
    Status: Inactive, Completed
 
@@ -61,7 +63,7 @@ Some of the best inventions that are vital to the 3d print of the rocket is the 
 
 **Project Name: Custom-1 / Widebody BT80**
 
-   Description: Single-stage rocket with custom 3D printed nose cone and OpenRocket simulations. Modular design allows for payload loading, with flight computers (Arduino) and a built in camera on a Raspberry Pi which allows for in-flight recording. Large nylon parachute and reinforced engine casings allow for a increased payload weight and resistance to ground collisions.
+   Description: Single-stage rocket with custom 3D printed nose cone and OpenRocket simulations. Modular design allows for payload loading, with flight computers (Arduino) and a built in camera on a Raspberry Pi which allows for in-flight recording. Large nylon parachute and reinforced engine casings allow for a increased payload weight and resistance to ground collisions. This rocket is painted a rich navy blue with a black hue fading up to its nose cone. Being the first rocket I built with the ability to carry scientific equipment, it serves as the framework for carrying payload up into the sky, followed by its successor, the Bloodhawk. The Bloodhawk builds on its modularity, carrying capacity, and technological achievement, all while being over 75% 3d printed, and only 3/4 the length. This rocket can fly up to 700 FT at 150 MPH with a full payload, all while being 6 FT tall and running on an F15-4 motor.
 
    Status: Active, Completed
 
@@ -69,7 +71,7 @@ Some of the best inventions that are vital to the 3d print of the rocket is the 
 
 **Project Name: High-Flier XL**
 
-   Description: A single-stage rocket that was a Estes design, that included the capacity to go ove 1300 FT on an E-series engine, and is also unable to carry payloads as the body diameter of the rocket is too small to efficiently carry a payload while balancing the need for the rocket to go over a certain altitude.
+   Description: A single-stage rocket that was a Estes design, that included the capacity to go ove 1300 FT on an E-series engine, and is also unable to carry payloads as the body diameter of the rocket is too small to efficiently carry a payload while balancing the need for the rocket to go over a certain altitude. Colored a striking black color, this rocket flew extremely high due to its short stature of 3 FT, but its massive fins were ultimately a downfall as the rocket landed in a field far away from the launch site - making it unrecoverable. This rocket was extremely fun to fly and will always be remembered as the "Blackbird" of its family.
 
   Status: Crashed, Completed, Not Recovered
 
@@ -88,6 +90,10 @@ Some of the best inventions that are vital to the 3d print of the rocket is the 
 **Project Name: Bloodhawk**
 
   Description: A single stage rocket with the latest custom design that features an all-new modular screw system, which allows for interchangable parts all throughout the rocket. While previous rockets such as the widebody bt80 (also known as stratos) have been implemented before, this is the first time mass-production of 3d printed parts will be used. Only the body tubes, parachutes, shock cords, and engine will be purchased online, all other parts such as nose cone, fins, and various connectors will all be 3d printed. Benefits of this include extreme modularity and customization, with standardized parts used between all modular sections, allowing for unparalleled attachment of different rocket parts. This rocket will be painted a striking red and black color, with dragon and skull decals all over for the image of power and technological prowess. With a length of 46.5 inches and diameter of 2.217 inches, this rocket is able to carry payloads upwards of 180 grams, all while being able to soar up to 1100 FT on an F50-6 motor. 
+
+  Status: Incomplete, Experimental
+
+---------------------
 
 **Project Name: Payload Bay**
 
