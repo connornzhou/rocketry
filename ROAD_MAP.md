@@ -18,3 +18,5 @@
 08/21/2025: Created a notes folder to document all of my plans/ideas for future use
 08/25/2025: Bought new 3d printer bed since the last one had clorox used on it that wiped away all of the adhesive, so the 3d prints not longer stuck onto the bed. Payload should be done printing then the sloped down engine nozzle will then be fabricated and printed.
 08/25/2025: Logging all of the previous 3d designs into the notes and projects folder, with emphasis on clean organization and full documentation.
+08/30/2025: New 3D printing bed allows for all the designs to stick to the bed, and now we can start designing more parts for the rocket, and getting around the problem of a faulty payload cad and a engine tube misfit. 
+08/30/2025: CFD Folder will also get updated with latest cfd images and designs, along with drag coefficient calculations and designs. Also updating read.me for better navigation.
