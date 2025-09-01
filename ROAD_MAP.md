@@ -21,3 +21,6 @@
 08/30/2025: New 3D printing bed allows for all the designs to stick to the bed, and now we can start designing more parts for the rocket, and getting around the problem of a faulty payload cad and a engine tube misfit. 
 08/30/2025: CFD Folder will also get updated with latest cfd images and designs, along with drag coefficient calculations and designs. Also updating read.me for better navigation.
 08/30/2025: Updating model rocket names in repository to: blackbird, nightfury, and stratos, however changing names of the directories will be hard, so the directory names will stay the same but the actual name of the rocket will be changed
+08/31/2025: Came to the realization that printing a sloping engine tube will be impossible since the thickness of the ring has to be the same, but the engine still has to fit through the hole, and that isnt possible if the thickness is the same
+08/31/2025: I will be focusing on the fabrication of the payload bay instead, as that is a more viable thing to cad at this time while I have time to think about the engine tube
+09/01/25: I'm also thinking about what more to add to the repository besides enhanced failure analysis, cfd simulations and images, more real-life launch images, and improved cad design and overviews about all the parts
