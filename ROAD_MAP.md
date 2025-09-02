@@ -24,3 +24,5 @@
 08/31/2025: Came to the realization that printing a sloping engine tube will be impossible since the thickness of the ring has to be the same, but the engine still has to fit through the hole, and that isnt possible if the thickness is the same
 08/31/2025: I will be focusing on the fabrication of the payload bay instead, as that is a more viable thing to cad at this time while I have time to think about the engine tube
 09/01/25: I'm also thinking about what more to add to the repository besides enhanced failure analysis, cfd simulations and images, more real-life launch images, and improved cad design and overviews about all the parts
+09/02/2025: Ideas to create a Notion page about rocketry to boost visual aspects since a github repo is not friendly or visually appealing to most users. Multiple 3D print filaments that could be used during printing to increase structural integrity and colors are also an option.
+09/02/2025: Only things that need to be CAD for the robot are the payload bay and engine tube, with rocket nearing final stages, I may consider the fact of putting the rocket together and ordering paint for the final design.
