@@ -27,3 +27,4 @@
 09/02/2025: Ideas to create a Notion page about rocketry to boost visual aspects since a github repo is not friendly or visually appealing to most users. Multiple 3D print filaments that could be used during printing to increase structural integrity and colors are also an option.
 09/02/2025: Only things that need to be CAD for the robot are the payload bay and engine tube, with rocket nearing final stages, I may consider the fact of putting the rocket together and ordering paint for the final design.
 09/03/2025: Created Notion ideas page to document and log all ideas for the repo, also working on CAD'ing the payload bay, have yet to think of a solution for the mis-sized engine tube - will most likely watch a video on how to design a custom screw system in Fusion
+09/03/2025: Updated proj tab with all designs from tinkercad and in the process of uploading the rest from autodesk fusion and the other account in which i have designs on
