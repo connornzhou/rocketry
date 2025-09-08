@@ -29,3 +29,4 @@
 09/03/2025: Created Notion ideas page to document and log all ideas for the repo, also working on CAD'ing the payload bay, have yet to think of a solution for the mis-sized engine tube - will most likely watch a video on how to design a custom screw system in Fusion
 09/03/2025: Updated proj tab with all designs from tinkercad and in the process of uploading the rest from autodesk fusion and the other account in which i have designs on
 09/07/2025: Did not have time to update any other parts of repo due to clubs and school, but I plan to finish the cad today and print it in the following couple of days
+09/07/2025: When 3d Printing the base of the payload bay, the bottom-most layer of monotonic lines started to print unevenly and start rising up, I will try switching to a different pattern and lowering the print speed to hopefully have a good print
