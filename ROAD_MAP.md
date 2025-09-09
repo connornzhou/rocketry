@@ -31,3 +31,4 @@
 09/07/2025: Did not have time to update any other parts of repo due to clubs and school, but I plan to finish the cad today and print it in the following couple of days
 09/07/2025: When 3d Printing the base of the payload bay, the bottom-most layer of monotonic lines started to print unevenly and start rising up, I will try switching to a different pattern and lowering the print speed to hopefully have a good print
 09/08/2025: When attempting to print the new payload bay the ABS plastic wont stick to the bed, so I will troubleshoot that and then proceed to upload the CFD simulations and designs to the github page
+09/08/2025: Making actual notion website that isn't just an ideas page, but takes the raw information from github and displays it in a format that is pleasing to look at
