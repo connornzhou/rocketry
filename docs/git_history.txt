@@ -1,0 +1,170 @@
+2025-09-08 Update ROAD_MAP.md
+2025-09-08 cfd process of creating mesh
+2025-09-08 Update ROAD_MAP.md
+2025-09-07 Update ROAD_MAP.md
+2025-09-07 Update ROAD_MAP.md
+2025-09-03 Create fins
+2025-09-03 Update ROAD_MAP.md
+2025-09-03 bt70 fin
+2025-09-03 bt70 payload parachute interface
+2025-09-03 bt80 payload bay
+2025-09-03 bt70 engine tube
+2025-09-03 bt70 engine support ring
+2025-09-03 bt70 base
+2025-09-03 bt70 baffle
+2025-09-03 Update ROAD_MAP.md
+2025-09-02 Update ROAD_MAP.md
+2025-09-01 Update ROAD_MAP.md
+2025-08-30 Update ROAD_MAP.md
+2025-08-30 Update README.md
+2025-08-30 Update README.md
+2025-08-30 Update README.md
+2025-08-30 Update README.md
+2025-08-30 Update ROAD_MAP.md
+2025-08-30 Create lower_base_hook_overview
+2025-08-30 lower base attachment point for parachute hook
+2025-08-30 Create rocket_para_hook_uni_overview
+2025-08-30 rocket parachute hook (modular screw system)
+2025-08-30 Create rocket_socket_uni_overview
+2025-08-30 rocket_socket_uni
+2025-08-25 Update ROAD_MAP.md
+2025-08-21 engine ring image
+2025-08-21 bt70engine_inner_ring_overview
+2025-08-21 v5 launch_rail
+2025-08-21 v4 launch_rail
+2025-08-21 v3 launch_rail
+2025-08-21 v2 launch_rail
+2025-08-21 v1 launch_rail
+2025-08-21 Update ROAD_MAP.md
+2025-08-21 Create cfd
+2025-08-21 Rename payload_bed.md to payload_bed
+2025-08-21 payload bed
+2025-08-21 Update modules
+2025-08-21 Create modules
+2025-08-21 Create test
+2025-08-17 Update README.md
+2025-08-17 bloodhawk_staging
+2025-08-17 Delete proj/test
+2025-08-17 Create launch_rail_overview
+2025-08-17 launch_rail
+2025-08-17 control_box
+2025-08-17 Update ROAD_MAP.md
+2025-08-17 Create simulations
+2025-08-17 Delete cfd
+2025-08-16 Update README.md
+2025-08-16 Update ROAD_MAP.md
+2025-08-16 Create rocket_hollister_2.mov
+2025-08-16 Create rocket_hollister_1.mov
+2025-08-16 Create rocket_hollister.mov
+2025-08-16 Create failure_analysis_20250816.md
+2025-08-16 Update README.md
+2025-08-16 pheonix rocket
+2025-08-16 aim120 rocket
+2025-08-16 moon_lander rocket
+2025-08-16 Add files via upload
+2025-08-16 Add files via upload
+2025-08-16 Add files via upload
+2025-08-16 Add files via upload
+2025-08-16 Delete visuals/images
+2025-08-16 Add files via upload
+2025-08-16 Delete visuals/Screenshot 2025-08-16 at 19.25.33.png
+2025-08-16 Add files via upload
+2025-08-16 Create images
+2025-08-16 Delete visuals
+2025-08-16 rocket images
+2025-08-16 Add files via upload
+2025-08-16 Add files via upload
+2025-08-16 Add files via upload
+2025-07-13 Create cfd
+2025-04-03 Add files via upload
+2025-04-03 Update overview
+2025-04-03 Update overview
+2025-04-03 Add files via upload
+2025-04-03 Delete OpenRocket/bloodhawk.ork
+2025-04-03 Create overview
+2025-04-03 Delete OpenRocket/crimson_dragon
+2025-04-03 Add files via upload
+2025-04-03 Create crimson_dragon
+2025-04-03 Update ROAD_MAP.md
+2025-04-02 parachute hook
+2025-04-02 3D parts bin
+2025-03-30 Update ROAD_MAP.md
+2025-03-29 Update ROAD_MAP.md
+2025-03-04 Update README.md
+2025-03-04 Rename road_map.md to ROAD_MAP.md
+2025-03-04 Create road_map.md
+2025-03-04 Update README.md
+2025-03-04 Create CODE_OF_CONDUCT.md
+2025-03-04 Update LICENSE
+2025-03-04 Update LICENSE
+2025-03-01 Create test
+2025-03-01 Delete proj
+2025-03-01 test proj
+2025-02-28 Update launchpad
+2025-02-28 Update control box
+2025-02-28 Create control box
+2025-02-28 Create launchpad concept
+2025-02-28 Delete OpenRocket/custom/experimental_designs
+2025-02-28 Delete OpenRocket/custom/test
+2025-02-28 Create test
+2025-02-28 Create experimental_designs
+2025-02-28 Delete OpenRocket/custom/experimental_designs
+2025-02-28 Delete OpenRocket/designs
+2025-02-28 test designs
+2025-02-28 Add files via upload
+2025-02-28 Delete sims/Test
+2025-02-28 Add files via upload
+2025-02-28 Create Test
+2025-02-28 Update README.md
+2025-02-28 Update README.md
+2025-02-28 Update README.md
+2025-02-28 Update README.md
+2025-02-27 Update README.md
+2025-02-27 README.md
+2025-02-27 Delete sims
+2025-02-27 Create sims
+2025-02-27 Delete sims
+2025-02-27 sims
+2025-01-19 designs
+2025-01-18 designs
+2024-06-29 Merge remote-tracking branch 'origin/main'
+2024-06-29 Added coupler, redesigned sled top and bottom to incorporate 70mm lip and 65mm apron
+2024-06-22 failure_analysis_20240525.md
+2024-06-22 failure_analysis_20240622.md
+2024-06-22 rename and move
+2024-06-22 moved file
+2024-06-22 updates
+2024-06-22 failure analysis
+2024-06-22 3d fins, motor mount, wider nose cone
+2024-06-22 failure_analysis_2
+2024-06-08 failure_analysis
+2024-06-08 failure_analysis
+2024-06-08 failure_analysis
+2024-05-24 Nose cone options
+2024-05-23 slicing notes
+2024-05-23 update
+2024-05-23 nose cone and mounts
+2024-05-23 body hardware
+2024-05-21 move to v2
+2024-05-21 mod payload for simulation
+2024-05-21 Modifications to fit into bt-80 tube
+2024-05-20 won't fit in tube, so mount vertically
+2024-05-09 electronics sled
+2024-05-07 clean up
+2024-05-07 launch notes
+2024-05-07 Migrate flight package to github
+2024-05-07 launch notes
+2024-05-07 IMU datasheet
+2024-05-07 2023-07-22 data captue
+2024-05-07 plot csv data set
+2024-05-07 Reduced fin size to improve aero performance
+2024-05-07 pi zero sled body
+2024-05-07 no change
+2024-05-05 1st wide body
+2024-05-05 custom baffle
+2024-05-05 moved to sub-folders
+2024-05-05 Redo check-in w/ more up-to-date version
+2024-05-05 Move kit-designs to legacy
+2024-05-05 Legacy designs initial check in
+2024-05-04 Initial check in for payload
+2024-05-04 Initial commit
