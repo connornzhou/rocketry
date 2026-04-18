@@ -1,0 +1,751 @@
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><title>Digital Optimization &amp; Calculations</title><style>
+/* cspell:disable-file */
+/* webkit printing magic: print all background colors */
+html {
+	-webkit-print-color-adjust: exact;
+}
+* {
+	box-sizing: border-box;
+	-webkit-print-color-adjust: exact;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+@media only screen {
+	body {
+		margin: 2em auto;
+		max-width: 900px;
+		color: rgb(55, 53, 47);
+	}
+}
+
+body {
+	line-height: 1.5;
+	white-space: pre-wrap;
+}
+
+a,
+a.visited {
+	color: inherit;
+	text-decoration: underline;
+}
+
+.pdf-relative-link-path {
+	font-size: 80%;
+	color: #444;
+}
+
+h1,
+h2,
+h3 {
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	font-weight: 600;
+	margin-bottom: 0;
+}
+
+/* Override strong tags inside headings to maintain consistent weight */
+h1 strong,
+h2 strong,
+h3 strong {
+	font-weight: 600;
+}
+
+.page-title {
+	font-size: 2.5rem;
+	font-weight: 700;
+	margin-top: 0;
+	margin-bottom: 0.75em;
+}
+
+h1 {
+	font-size: 1.875rem;
+	margin-top: 1.875rem;
+}
+
+h2 {
+	font-size: 1.5rem;
+	margin-top: 1.5rem;
+}
+
+h3 {
+	font-size: 1.25rem;
+	margin-top: 1.25rem;
+}
+
+.source {
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	padding: 1.5em;
+	word-break: break-all;
+}
+
+.callout {
+	border-radius: 10px;
+	padding: 1rem;
+}
+
+figure {
+	margin: 1.25em 0;
+	page-break-inside: avoid;
+}
+
+figcaption {
+	opacity: 0.5;
+	font-size: 85%;
+	margin-top: 0.5em;
+}
+
+mark {
+	background-color: transparent;
+}
+
+.indented {
+	padding-left: 1.5em;
+}
+
+hr {
+	background: transparent;
+	display: block;
+	width: 100%;
+	height: 1px;
+	visibility: visible;
+	border: none;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+img {
+	max-width: 100%;
+}
+
+@media only print {
+	img {
+		max-height: 100vh;
+		object-fit: contain;
+	}
+
+	table.collection-content {
+		width: 100%;
+		table-layout: fixed;
+	}
+
+	table.collection-content th,
+	table.collection-content td {
+		overflow-wrap: anywhere;
+	}
+
+	table.collection-content td > .user,
+	table.collection-content td > time {
+		white-space: pre-wrap;
+	}
+}
+
+@page {
+	margin: 1in;
+}
+
+.collection-content-wrapper {
+	overflow-x: auto;
+}
+
+@media only print {
+	.collection-content-wrapper {
+		overflow-x: visible;
+	}
+}
+
+.collection-content {
+	font-size: 0.875rem;
+}
+
+.collection-content td {
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.column-list {
+	display: flex;
+	gap: 46px;
+}
+
+.column {
+	min-width: 0;
+	overflow: hidden;
+}
+
+.column > *:first-child {
+	margin-top: 0;
+}
+
+.table_of_contents-item {
+	display: block;
+	font-size: 0.875rem;
+	line-height: 1.3;
+	padding: 0.125rem;
+}
+
+.table_of_contents-indent-1 {
+	margin-left: 1.5rem;
+}
+
+.table_of_contents-indent-2 {
+	margin-left: 3rem;
+}
+
+.table_of_contents-indent-3 {
+	margin-left: 4.5rem;
+}
+
+.table_of_contents-link {
+	text-decoration: none;
+	opacity: 0.7;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.18);
+}
+
+table,
+th,
+td {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+table {
+	border-collapse: collapse;
+	border-left: none;
+	border-right: none;
+}
+
+th,
+td {
+	font-weight: normal;
+	padding: 0.25em 0.5em;
+	line-height: 1.5;
+	min-height: 1.5em;
+	text-align: left;
+}
+
+th {
+	color: rgba(55, 53, 47, 0.6);
+}
+
+ol,
+ul {
+	margin: 0;
+	margin-block-start: 0.6em;
+	margin-block-end: 0.6em;
+}
+
+li > ol:first-child,
+li > ul:first-child {
+	margin-block-start: 0.6em;
+}
+
+ul > li {
+	list-style: disc;
+}
+
+ul.to-do-list {
+	padding-inline-start: 0;
+}
+
+ul.to-do-list > li {
+	list-style: none;
+}
+
+.to-do-children-checked {
+	text-decoration: line-through;
+	opacity: 0.375;
+}
+
+ul.toggle > li {
+	list-style: none;
+}
+
+ul {
+	padding-inline-start: 1.7em;
+}
+
+ul > li {
+	padding-left: 0.1em;
+}
+
+ol {
+	padding-inline-start: 1.6em;
+}
+
+ol.numbered-list.numbered-list-digits-2 {
+	padding-inline-start: 2em;
+}
+
+ol.numbered-list.numbered-list-digits-3plus {
+	padding-inline-start: 2.4em;
+}
+
+ol > li {
+	padding-left: 0.2em;
+}
+
+.mono ol {
+	padding-inline-start: 2em;
+}
+
+.mono ol > li {
+	text-indent: -0.4em;
+}
+
+.toggle {
+	padding-inline-start: 0em;
+	list-style-type: none;
+}
+
+/* Indent toggle children */
+.toggle > li > details {
+	padding-left: 1.7em;
+}
+
+.toggle > li > details > summary {
+	margin-left: -1.1em;
+}
+
+.selected-value {
+	display: inline-block;
+	padding: 0 0.5em;
+	background: rgba(206, 205, 202, 0.5);
+	border-radius: 3px;
+	margin-right: 0.5em;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+	white-space: nowrap;
+}
+
+.collection-title {
+	display: inline-block;
+	margin-right: 1em;
+}
+
+.page-description {
+	margin-bottom: 2em;
+}
+
+.simple-table {
+	margin-top: 1em;
+	font-size: 0.875rem;
+	empty-cells: show;
+}
+.simple-table td {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table th {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table-header-color {
+	background: rgb(247, 246, 243);
+	color: black;
+}
+.simple-table-header {
+	font-weight: 500;
+}
+
+time {
+	opacity: 0.5;
+}
+
+.icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	max-width: 1.2em;
+	max-height: 1.2em;
+	text-decoration: none;
+	vertical-align: text-bottom;
+	margin-right: 0.5em;
+}
+
+img.icon {
+	border-radius: 3px;
+}
+
+.callout img.notion-static-icon {
+	width: 1em;
+	height: 1em;
+}
+
+.callout p {
+	margin: 0;
+}
+
+.callout h1,
+.callout h2,
+.callout h3 {
+	margin: 0 0 0.6rem;
+}
+
+.user-icon {
+	width: 1.5em;
+	height: 1.5em;
+	border-radius: 100%;
+	margin-right: 0.5rem;
+}
+
+.user-icon-inner {
+	font-size: 0.8em;
+}
+
+.text-icon {
+	border: 1px solid #000;
+	text-align: center;
+}
+
+.page-cover-image {
+	display: block;
+	object-fit: cover;
+	width: 100%;
+	max-height: 30vh;
+}
+
+.page-header-icon {
+	font-size: 3rem;
+	margin-bottom: 1rem;
+}
+
+.page-header-icon-with-cover {
+	margin-top: -0.72em;
+	margin-left: 0.07em;
+}
+
+.page-header-icon img {
+	border-radius: 3px;
+}
+
+.link-to-page {
+	margin: 1em 0;
+	padding: 0;
+	border: none;
+	font-weight: 500;
+}
+
+p > .user {
+	opacity: 0.5;
+}
+
+td > .user,
+td > time {
+	white-space: nowrap;
+}
+
+input[type="checkbox"] {
+	transform: scale(1.5);
+	margin-right: 0.6em;
+	vertical-align: middle;
+}
+
+p {
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+
+.image {
+	border: none;
+	margin: 1.5em 0;
+	padding: 0;
+	border-radius: 0;
+	text-align: center;
+}
+
+.code,
+code {
+	background: rgba(135, 131, 120, 0.15);
+	border-radius: 3px;
+	padding: 0.2em 0.4em;
+	border-radius: 3px;
+	font-size: 85%;
+	tab-size: 2;
+}
+
+code {
+	color: #eb5757;
+}
+
+.code {
+	padding: 1.5em 1em;
+}
+
+.code-wrap {
+	white-space: pre-wrap;
+	word-break: break-all;
+}
+
+.code > code {
+	background: none;
+	padding: 0;
+	font-size: 100%;
+	color: inherit;
+}
+
+blockquote {
+	font-size: 1em;
+	margin: 1em 0;
+	padding-left: 1em;
+	border-left: 3px solid rgb(55, 53, 47);
+}
+
+blockquote.quote-large {
+	font-size: 1.25em;
+}
+
+.bookmark {
+	text-decoration: none;
+	max-height: 8em;
+	padding: 0;
+	display: flex;
+	width: 100%;
+	align-items: stretch;
+}
+
+.bookmark-title {
+	font-size: 0.85em;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	height: 1.75em;
+	white-space: nowrap;
+}
+
+.bookmark-text {
+	display: flex;
+	flex-direction: column;
+}
+
+.bookmark-info {
+	flex: 4 1 180px;
+	padding: 12px 14px 14px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.bookmark-image {
+	width: 33%;
+	flex: 1 1 180px;
+	display: block;
+	position: relative;
+	object-fit: cover;
+	border-radius: 1px;
+}
+
+.bookmark-description {
+	color: rgba(55, 53, 47, 0.6);
+	font-size: 0.75em;
+	overflow: hidden;
+	max-height: 4.5em;
+	word-break: break-word;
+}
+
+.bookmark-href {
+	font-size: 0.75em;
+	margin-top: 0.25em;
+}
+
+.sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol"; }
+.code { font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace; }
+.serif { font-family: Lyon-Text, Georgia, ui-serif, serif; }
+.mono { font-family: iawriter-mono, Nitti, Menlo, Courier, monospace; }
+.pdf .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK JP'; }
+.pdf:lang(zh-CN) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK SC'; }
+.pdf:lang(zh-TW) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK TC'; }
+.pdf:lang(ko-KR) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK KR'; }
+.pdf .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.pdf .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK JP'; }
+.pdf:lang(zh-CN) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK SC'; }
+.pdf:lang(zh-TW) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK TC'; }
+.pdf:lang(ko-KR) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK KR'; }
+.pdf .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.highlight-default {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.highlight-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.highlight-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.highlight-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.highlight-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.highlight-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.highlight-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.highlight-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.highlight-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.highlight-default_background {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray_background {
+	background: rgba(42, 28, 0, 0.07);
+}
+.highlight-brown_background {
+	background: rgba(139, 46, 0, 0.086);
+}
+.highlight-orange_background {
+	background: rgba(224, 101, 1, 0.129);
+}
+.highlight-yellow_background {
+	background: rgba(211, 168, 0, 0.137);
+}
+.highlight-teal_background {
+	background: rgba(0, 100, 45, 0.09);
+}
+.highlight-blue_background {
+	background: rgba(0, 124, 215, 0.094);
+}
+.highlight-purple_background {
+	background: rgba(102, 0, 178, 0.078);
+}
+.highlight-pink_background {
+	background: rgba(197, 0, 93, 0.086);
+}
+.highlight-red_background {
+	background: rgba(223, 22, 0, 0.094);
+}
+.block-color-default {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.block-color-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.block-color-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.block-color-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.block-color-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.block-color-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.block-color-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.block-color-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.block-color-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.block-color-default_background {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray_background {
+	background: rgba(240, 239, 237, 1);
+}
+.block-color-brown_background {
+	background: rgba(245, 237, 233, 1);
+}
+.block-color-orange_background {
+	background: rgba(251, 235, 222, 1);
+}
+.block-color-yellow_background {
+	background: rgba(249, 243, 220, 1);
+}
+.block-color-teal_background {
+	background: rgba(232, 241, 236, 1);
+}
+.block-color-blue_background {
+	background: rgba(229, 242, 252, 1);
+}
+.block-color-purple_background {
+	background: rgba(243, 235, 249, 1);
+}
+.block-color-pink_background {
+	background: rgba(250, 233, 241, 1);
+}
+.block-color-red_background {
+	background: rgba(252, 233, 231, 1);
+}
+.select-value-color-default { background-color: rgba(42, 28, 0, 0.07); }
+.select-value-color-gray { background-color: rgba(28, 19, 1, 0.11); }
+.select-value-color-brown { background-color: rgba(127, 51, 0, 0.156); }
+.select-value-color-orange { background-color: rgba(196, 88, 0, 0.203); }
+.select-value-color-yellow { background-color: rgba(209, 156, 0, 0.282); }
+.select-value-color-green { background-color: rgba(0, 96, 38, 0.156); }
+.select-value-color-blue { background-color: rgba(0, 118, 217, 0.203); }
+.select-value-color-purple { background-color: rgba(92, 0, 163, 0.141); }
+.select-value-color-pink { background-color: rgba(183, 0, 78, 0.152); }
+.select-value-color-red { background-color: rgba(206, 24, 0, 0.164); }
+
+.checkbox {
+	display: inline-flex;
+	vertical-align: text-bottom;
+	width: 16;
+	height: 16;
+	background-size: 16px;
+	margin-left: 2px;
+	margin-right: 5px;
+}
+
+.checkbox-on {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%2358A9D7%22%2F%3E%0A%3Cpath%20d%3D%22M6.71429%2012.2852L14%204.9995L12.7143%203.71436L6.71429%209.71378L3.28571%206.2831L2%207.57092L6.71429%2012.2852Z%22%20fill%3D%22white%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+
+.checkbox-off {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20x%3D%220.75%22%20y%3D%220.75%22%20width%3D%2214.5%22%20height%3D%2214.5%22%20fill%3D%22white%22%20stroke%3D%22%2336352F%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+	
+</style></head><body><article id="26d5e350-24ce-802f-adc6-e706c9aa75c4" class="page sans"><header><img class="page-cover-image" src="Digital%20Optimization%20&amp;%20Calculations/Screenshot_2025-09-14_at_18.52.21.png" style="object-position:center 0%"/><h1 class="page-title" dir="auto">Digital Optimization &amp; Calculations</h1><p class="page-description" dir="auto"></p><table class="properties"><tbody><tr class="property-row property-row-created_time"><th><span class="icon property-icon"><img src="https://www.notion.so/icons/clock_gray.svg" style="width:14px;height:14px;display:block"/></span>Created</th><td><time>September 12, 2025 7:16 PM</time></td></tr><tr class="property-row property-row-multi_select"><th><span class="icon property-icon"><img src="https://www.notion.so/icons/list_gray.svg" style="width:14px;height:14px;display:block"/></span>Tags</th><td><span class="selected-value select-value-color-green">Experiment</span><span class="selected-value select-value-color-default">Simulation</span></td></tr><tr class="property-row property-row-status"><th><span class="icon property-icon"><img src="https://www.notion.so/icons/burst_gray.svg" style="width:14px;height:14px;display:block"/></span>Status</th><td><span class="status-value select-value-color-blue"><div class="status-dot status-dot-color-blue"></div>In progress</span></td></tr></tbody></table></header><div class="page-body"><div style="display:contents" dir="auto"><h2 id="30a5e350-24ce-80da-9717-f2b983fe18ea" class="">Overview:</h2></div><div style="display:contents" dir="auto"><p id="30a5e350-24ce-8023-a7dd-f808acd3fec6" class="">Before physically designing my rocket, I use computational simulation software in order to model, test, and optimize rocket aerodynamic and stability performance. This ultimately minimizes structural risk, reduces material waste, and can accurately predict flight characteristics under simulated launch conditions.</p></div><div style="display:contents" dir="auto"><h2 id="30a5e350-24ce-8068-8d49-e6c5c06b8958" class=""><mark class="highlight-teal_background">Design Process:</mark></h2></div><div style="display:contents" dir="auto"><p id="30a5e350-24ce-80cc-8818-f61545d2777c" class="">The goal is to design a rocket that fulfills certain mission requirements while also being reliable and modular, with constraints being:</p></div><div style="display:contents" dir="auto"><ul id="30a5e350-24ce-800a-a93b-ce0ab916359c" class="bulleted-list"><li style="list-style-type:disc">Maximizing apogee for current motor class</li></ul></div><div style="display:contents" dir="auto"><ul id="30a5e350-24ce-804b-b76a-e59204214125" class="bulleted-list"><li style="list-style-type:disc">Maintaining rocket stability (within 1-2 calibers)</li></ul></div><div style="display:contents" dir="auto"><ul id="30a5e350-24ce-806d-be4c-fccd629a8d26" class="bulleted-list"><li style="list-style-type:disc">Ensure safe descent velocity</li></ul></div><div style="display:contents" dir="auto"><ul id="30a5e350-24ce-803b-bfca-eb90d25739d9" class="bulleted-list"><li style="list-style-type:disc">Minimizing drag</li></ul></div><div style="display:contents" dir="auto"><ul id="30a5e350-24ce-801c-956c-d7de72af8602" class="bulleted-list"><li style="list-style-type:disc">Material quality and surface area in order to improve efficiency</li></ul></div><div style="display:contents" dir="auto"><ul id="30a5e350-24ce-8088-8280-fbc3c08a6fce" class="bulleted-list"><li style="list-style-type:disc">Capability to carry certain weights (if mission permits)</li></ul></div><div style="display:contents" dir="auto"><p id="30a5e350-24ce-8037-9bdb-c7f361f8c952" class="">
+</p></div><div style="display:contents" dir="auto"><hr id="30a5e350-24ce-80d1-9369-d4cdc79cd9b6"/></div><div style="display:contents" dir="auto"><h2 id="30a5e350-24ce-80e3-b065-d6205a26cc9e" class="">Phoenix Rocket:</h2></div><div style="display:contents" dir="auto"><p id="30a5e350-24ce-801e-82b2-ddb8bea6f73b" class="">Mission Requirements:</p></div><div style="display:contents" dir="auto"><ul id="30a5e350-24ce-803e-b20a-efbeb1b650b5" class="bulleted-list"><li style="list-style-type:disc">Be able to carry at least 120 grams of payload for flight computer &amp; camera</li></ul></div><div style="display:contents" dir="auto"><ul id="30a5e350-24ce-80a1-992e-d898d081ddb3" class="bulleted-list"><li style="list-style-type:disc">Achieve altitude over 1000ft</li></ul></div><div style="display:contents" dir="auto"><ul id="30a5e350-24ce-805c-858e-f1c3fd0bd07f" class="bulleted-list"><li style="list-style-type:disc">Incorporate 3D printed parts for first time</li></ul></div><div style="display:contents" dir="auto"><p id="30b5e350-24ce-8086-a876-fc0f973e44d5" class="">
+</p></div><div style="display:contents" dir="auto"><p id="30b5e350-24ce-800a-bb24-dc269e7ceaa9" class="">These were the steps and changes ultimately made during the digital design of the rocket, will go more in depth later on.</p></div><div style="display:contents" dir="auto"><h3 id="30b5e350-24ce-8064-86a4-f470f09d07c5" class="">1. Baseline Model</h3></div><div style="display:contents" dir="auto"><ul id="30b5e350-24ce-80ec-9f8c-e7eb92cc7659" class="bulleted-list"><li style="list-style-type:disc">Standard body tube + ogive nose cone</li></ul></div><div style="display:contents" dir="auto"><ul id="30b5e350-24ce-804b-a7d9-cecd4666eb2d" class="bulleted-list"><li style="list-style-type:disc">Three-fin configuration</li></ul></div><div style="display:contents" dir="auto"><ul id="30b5e350-24ce-803f-b6d9-c8fc3e35f3c3" class="bulleted-list"><li style="list-style-type:disc">Initial motor test</li></ul></div><div style="display:contents" dir="auto"><h3 id="30b5e350-24ce-80ec-81f9-c138c946e2bb" class="">2. Stability Adjustment</h3></div><div style="display:contents" dir="auto"><ul id="30b5e350-24ce-808f-b3ec-c1c57e030816" class="bulleted-list"><li style="list-style-type:disc">Increased fin surface area</li></ul></div><div style="display:contents" dir="auto"><ul id="30b5e350-24ce-806a-8c2f-d7d8139033ec" class="bulleted-list"><li style="list-style-type:disc">Modified sweep angle</li></ul></div><div style="display:contents" dir="auto"><ul id="30b5e350-24ce-8099-820e-d419ac5553a1" class="bulleted-list"><li style="list-style-type:disc">Adjusted nose mass distribution</li></ul></div><div style="display:contents" dir="auto"><h3 id="30b5e350-24ce-8088-9dc4-f865e8005eda" class="">3. Drag Optimization</h3></div><div style="display:contents" dir="auto"><ul id="30b5e350-24ce-80f9-a799-e7327c2030a8" class="bulleted-list"><li style="list-style-type:disc">Reduced fin thickness</li></ul></div><div style="display:contents" dir="auto"><ul id="30b5e350-24ce-80c7-8e53-d3365222d694" class="bulleted-list"><li style="list-style-type:disc">Refined root chord length</li></ul></div><div style="display:contents" dir="auto"><ul id="30b5e350-24ce-8068-aaf4-de484e2864d4" class="bulleted-list"><li style="list-style-type:disc">Evaluated altitude impact of added stability components</li></ul></div><div style="display:contents" dir="auto"><p id="30a5e350-24ce-803d-a0a0-e7eb5bc92d99" class="">
+</p></div><div style="display:contents" dir="auto"><p id="30a5e350-24ce-8028-9b70-e297c47285eb" class="">To solve for rocket stability caliber, essentially meaning the rocket’s ability to correct itself during flight, can be represented with the equation below. <em>CP</em> stands for the Center of Pressure, or essentially where the sum of aerodynamic forces on the rocket react. Next is <em>CG</em>, or the Center of Gravity, is the location where the total force of gravity appears to act, and where the rocket is balanced in all directions. Lastly, <em>D</em>, is simply the diameter of the rocket.</p></div><div style="display:contents" dir="auto"><p id="30a5e350-24ce-80fa-98ee-d0465f645a66" class="">
+</p></div><div style="display:contents" dir="auto"><figure id="30a5e350-24ce-8096-a99c-c1a2266d31d7" class="equation"><style>@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css')</style><div class="equation-container"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>C</mi><mi>a</mi><mi>l</mi><mi>i</mi><mi>b</mi><mi>e</mi><mi>r</mi><mi>s</mi><mo>=</mo><mo stretchy="false">(</mo><mi>C</mi><mi>P</mi><mo>−</mo><mi>C</mi><mi>G</mi><mo stretchy="false">)</mo><mi mathvariant="normal">/</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">Calibers = (CP - CG)/D</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mord mathnormal">a</span><span class="mord mathnormal" style="margin-right:0.01968em;">l</span><span class="mord mathnormal">ib</span><span class="mord mathnormal">ers</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.13889em;">CP</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">CG</span><span class="mclose">)</span><span class="mord">/</span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span></span></span></span></span></div></figure></div><div style="display:contents" dir="auto"><h2 id="30a5e350-24ce-8079-8cc3-f2b9030c7ed5" class="">Initial:</h2></div><div style="display:contents" dir="auto"><p id="30a5e350-24ce-80a7-9250-d91ddf2014e4" class="">Initial simulations proved that the rocket was initially only capable of reaching 900ft with 65.26 grams of payload. In order to correct rocket characteristics in order to fit mission requirements, reducing the rocket size from 57” to 45” was necessary, combined with smaller fins reduced from around 11” in length and 4” in height to 7” in length and 2” in height, while still maintaining proper stability. </p></div><div style="display:contents" dir="ltr"><figure id="30a5e350-24ce-8062-9869-c71d5d6af1bb" class="image"><a href="Digital%20Optimization%20&amp;%20Calculations/Screenshot_2026-02-17_at_13.31.30.png"><img style="width:2748px" src="Digital%20Optimization%20&amp;%20Calculations/Screenshot_2026-02-17_at_13.31.30.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="30a5e350-24ce-806b-b330-fc6490dc8aaa" class="">However, as seen here, even with a 120 gram payload mass and powerful motor, the rocket still manages a 3.78 stability caliber, exceeding the 1-2 caliber stability range seen before. After looking through individual mass components, I discovered that the nose cone weighed 161.39 grams instead of 48 grams!</p></div><div style="display:contents" dir="ltr"><figure id="30a5e350-24ce-8054-a4b4-c81a75c0bab0" class="image"><a href="Digital%20Optimization%20&amp;%20Calculations/Screenshot_2026-02-17_at_13.37.26.png"><img style="width:2750px" src="Digital%20Optimization%20&amp;%20Calculations/Screenshot_2026-02-17_at_13.37.26.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="30a5e350-24ce-80a5-8bb0-c63eb1983428" class="">Ultimately resulting in a 166ft gain and a 1.97 caliber, allowing the rocket to be stable and “calibrate” itself during flight from wind changes in speed and direction.</p></div><div style="display:contents" dir="auto"><p id="30b5e350-24ce-80f6-b000-ffb02e5f7333" class="">
+</p></div><div style="display:contents" dir="auto"><hr id="30b5e350-24ce-804b-b002-c9e6326c70a4"/></div><div style="display:contents" dir="auto"><h2 id="30b5e350-24ce-8063-ace9-f433e59d75a4" class="">Performance Metrics:</h2></div><div style="display:contents" dir="auto"><p id="30b5e350-24ce-80be-8272-df2c5189d3b0" class="">Core flight data: CONFIGURATION: (F50-6)</p></div><div style="display:contents" dir="ltr"><table id="30b5e350-24ce-8072-9413-e7409ce4ac7a" class="simple-table"><tbody><div style="display:contents" dir="ltr"><tr id="30b5e350-24ce-80bb-a4e6-fdbe64c6a15d"><td id="}kr&gt;" class="" style="width:621.5px">Predicted Apogee</td><td id="VxKO" class="" style="width:621.5px">1459.72 ft</td></tr></div><div style="display:contents" dir="ltr"><tr id="30b5e350-24ce-808d-9c31-c028df6b62a4"><td id="}kr&gt;" class="" style="width:621.5px">Maximum Velocity</td><td id="VxKO" class="" style="width:621.5px">285.97 mph</td></tr></div><div style="display:contents" dir="ltr"><tr id="30b5e350-24ce-8063-a82f-c60eedf5753b"><td id="}kr&gt;" class="" style="width:621.5px">Peak Acceleration</td><td id="VxKO" class="" style="width:621.5px">15.48 G</td></tr></div><div style="display:contents" dir="ltr"><tr id="30b5e350-24ce-80b2-804d-d1efce85e5f1"><td id="}kr&gt;" class="" style="width:621.5px">Burn time</td><td id="VxKO" class="" style="width:621.5px">1.42 sec</td></tr></div><div style="display:contents" dir="ltr"><tr id="30b5e350-24ce-803b-abbb-e12f23c2ca4d"><td id="}kr&gt;" class="" style="width:621.5px">Time to apogee (max height)</td><td id="VxKO" class="" style="width:621.5px">7.74 sec</td></tr></div><div style="display:contents" dir="ltr"><tr id="30b5e350-24ce-800b-b194-ffb465215c7f"><td id="}kr&gt;" class="" style="width:621.5px">Drag coefficient</td><td id="VxKO" class="" style="width:621.5px">N/A Requires CFD Software (will later be published)</td></tr></div><div style="display:contents" dir="ltr"><tr id="30b5e350-24ce-80f9-86f9-e106cd8a2d73"><td id="}kr&gt;" class="" style="width:621.5px">Descent rate under parachute</td><td id="VxKO" class="" style="width:621.5px">6.69 mph</td></tr></div><div style="display:contents" dir="ltr"><tr id="30b5e350-24ce-80ec-93eb-c687348c636b"><td id="}kr&gt;" class="" style="width:621.5px">Flight time (Total)</td><td id="VxKO" class="" style="width:621.5px">175 sec</td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><h2 id="30b5e350-24ce-8043-b962-dd005d84cabd" class="">Analysis:</h2></div><div style="display:contents" dir="auto"><ul id="30b5e350-24ce-8040-aca1-f8ec19bcb636" class="toggle"><li><details open=""><summary>Apogee</summary><div style="display:contents" dir="auto"><p id="30b5e350-24ce-80f6-8ff2-f1116f7cc0d4" class="">The final configuration achieved a predicted apogee of around 1460ft. While higher altitudes were attainable using larger fins or lighter construction, those changes reduced structural robustness and stability margin. The selected configuration balanced altitude optimization with flight reliability with the mission objective of carrying a 120g payload as well. However, since this is not a competition rocket and is purely made for scientific/videography purposes, the maximum apogee is ultimately irrelevant compared to flight stability or speed.</p></div></details></li></ul></div><div style="display:contents" dir="auto"><ul id="30b5e350-24ce-805f-b10e-eeb35a106e0e" class="toggle"><li><details open=""><summary>Velocity</summary></details></li></ul></div><div style="display:contents" dir="auto"><ul id="30b5e350-24ce-801b-b61b-eda1b8d49651" class="toggle"><li><details open=""><summary>Acceleration</summary></details></li></ul></div><div style="display:contents" dir="auto"><ul id="30b5e350-24ce-80dc-b48a-c00cc1a0a83f" class="toggle"><li><details open=""><summary>Drag Coefficient</summary></details></li></ul></div><div style="display:contents" dir="auto"><h2 id="30b5e350-24ce-80b7-95f0-dd37eaf9eb23" class="">Equations used:</h2></div><div style="display:contents" dir="auto"><ul id="30c5e350-24ce-8078-a787-ddefdde3ec2c" class="toggle"><li><details open=""><summary>Drag Equation</summary></details></li></ul></div><div style="display:contents" dir="auto"><ul id="30c5e350-24ce-8028-9359-e759a19bc76c" class="toggle"><li><details open=""><summary>Thrust to Weight Ratio</summary></details></li></ul></div><div style="display:contents" dir="auto"><ul id="30c5e350-24ce-8054-b1e8-d1e4864a75a8" class="toggle"><li><details open=""><summary>Rocket Thrust Equation</summary><div style="display:contents" dir="auto"><p id="30c5e350-24ce-8028-a67a-dd0bca99291b" class="">This formula is used to calculate the thrust of a rocket.</p></div><div style="display:contents" dir="auto"><blockquote id="30c5e350-24ce-807f-959a-d41f8aedb00e" class="">While the full thrust equation provides a theoretical framework for understanding rocket propulsion, flight simulations were ultimately based on manufacturer thrust curve data. Because commercial motors are proven and tested, their published performance already incorporates real combustion and nozzle effects. Using this measured data improved modeling reliability and reduced dependence on assumed thermodynamic parameters.</blockquote></div><div style="display:contents" dir="auto"><p id="30c5e350-24ce-8098-95cf-e2be79764b7b" class="">
+</p></div><div style="display:contents" dir="auto"><figure id="30c5e350-24ce-80ca-9cce-d12f936d404c" class="equation"><style>@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css')</style><div class="equation-container"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>F</mi><mo>=</mo><mover accent="true"><mi>m</mi><mo>˙</mo></mover><msub><mi>V</mi><mi>e</mi></msub><mo>+</mo><mo stretchy="false">(</mo><msub><mi>p</mi><mi>e</mi></msub><mo>−</mo><msub><mi>p</mi><mi>a</mi></msub><mo stretchy="false">)</mo><msub><mi>A</mi><mi>e</mi></msub></mrow><annotation encoding="application/x-tex">F = ṁV_e + (p_e - p_a)A_e</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">m</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1389em;"><span class="mord">˙</span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">p</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal">p</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">a</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></div></figure></div><div style="display:contents" dir="auto"><p id="30c5e350-24ce-803f-87d0-f39c2b2c9e21" class=""><em>F</em>: Thrust force (Newtons) </p></div><div style="display:contents" dir="auto"><p id="30c5e350-24ce-80ee-8293-f9c5da122a4c" class="">ṁ: Propellant mass flow rate </p></div><div style="display:contents" dir="auto"><p id="30c5e350-24ce-806b-b1fb-f784312eae85" class=""><style>@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css')</style><span data-token-index="0" contenteditable="false" class="notion-text-equation-token" style="user-select:all;-webkit-user-select:all;-moz-user-select:all"><span></span><span><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>e</mi></msub></mrow><annotation encoding="application/x-tex">V_e</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span><span>﻿</span></span>: Exit velocity of exhaust gasses </p></div><div style="display:contents" dir="auto"><p id="30c5e350-24ce-809c-8fcb-e7ef55b47d01" class=""><style>@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css')</style><span data-token-index="0" contenteditable="false" class="notion-text-equation-token" style="user-select:all;-webkit-user-select:all;-moz-user-select:all"><span></span><span><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mi>e</mi></msub></mrow><annotation encoding="application/x-tex">P_e</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span><span>﻿</span></span>: Pressure of the exhaust gas at nozzle exit</p></div><div style="display:contents" dir="auto"><p id="30c5e350-24ce-80a8-8f09-cc8e6936d24a" class=""><style>@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css')</style><span data-token-index="0" contenteditable="false" class="notion-text-equation-token" style="user-select:all;-webkit-user-select:all;-moz-user-select:all"><span></span><span><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mi>a</mi></msub></mrow><annotation encoding="application/x-tex">P_a</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">a</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span><span>﻿</span></span>: Ambient atmospheric pressure</p></div><div style="display:contents" dir="auto"><p id="30c5e350-24ce-80c5-9c7f-f82ddc9f41a9" class=""><style>@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css')</style><span data-token-index="0" contenteditable="false" class="notion-text-equation-token" style="user-select:all;-webkit-user-select:all;-moz-user-select:all"><span></span><span><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mi>e</mi></msub></mrow><annotation encoding="application/x-tex">A_e</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span><span>﻿</span></span>: Cross-sectional area of nozzle exit</p></div><div style="display:contents" dir="auto"><p id="30c5e350-24ce-80c2-ac3f-eec75b8119b8" class="">
+</p></div><div style="display:contents" dir="auto"><ol type="1" id="30c5e350-24ce-8081-aaa7-eb6f6e15fa41" class="numbered-list" start="1"><li>In our case, <em>F</em> would be simply represented as 50 newtons, as the “50” in “F50” simply indicates the thrust force in newtons. </li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="30c5e350-24ce-800c-b532-f1e165064332" class="numbered-list" start="2"><li>Next, ṁ is calculated through the equation of:</li></ol></div><div style="display:contents" dir="auto"><figure id="30c5e350-24ce-8060-9862-c2b156b6dd6a" class="equation"><style>@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css')</style><div class="equation-container"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mover accent="true"><mi>m</mi><mo>˙</mo></mover><mo>=</mo><mfrac><mrow><mtext>∆</mtext><mi>m</mi></mrow><mrow><mtext>∆</mtext><mi>t</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">ṁ=\frac{∆m}{∆t}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6679em;"></span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">m</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1389em;"><span class="mord">˙</span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.7936em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.1076em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">∆</span><span class="mord mathnormal">t</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">∆</span><span class="mord mathnormal">m</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div></figure></div><div style="display:contents" dir="auto"><p id="30c5e350-24ce-806d-a4e8-ef2a1ef42b78" class=""><style>@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css')</style><span data-token-index="0" contenteditable="false" class="notion-text-equation-token" style="user-select:all;-webkit-user-select:all;-moz-user-select:all"><span></span><span><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>∆</mtext><mi>m</mi></mrow><annotation encoding="application/x-tex">∆m</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord">∆</span><span class="mord mathnormal">m</span></span></span></span></span><span>﻿</span></span> represents the total mass of fuel and oxidizer consumed, and <style>@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css')</style><span data-token-index="0" contenteditable="false" class="notion-text-equation-token" style="user-select:all;-webkit-user-select:all;-moz-user-select:all"><span></span><span><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>∆</mtext><mi>t</mi></mrow><annotation encoding="application/x-tex">∆t</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6151em;"></span><span class="mord">∆</span><span class="mord mathnormal">t</span></span></span></span></span><span>﻿</span></span> represents the total time that the engine is firing. So, with 38g of total fuel, and with a 1.4 second burn time, our <strong>ṁ</strong> would be 0.027 kg/s. So, the motor ejects around 0.027 kg of mass every second.</p></div><div style="display:contents" dir="ltr"><figure class="block-color-gray_background callout" style="white-space:pre-wrap;display:flex" id="30c5e350-24ce-8080-ac1b-ea250d3bafe5"><div style="font-size:1.5em"><span class="icon">💡</span></div><div style="width:100%"><div style="display:contents" dir="auto"><p id="30c5e350-24ce-8082-ae49-d4470655f7dd" class="">However, this assumes that the rocket engine fires at 0.027 kg/s until all of the propellant is gone. In reality, this will shift due to manufacturing conditions or environmental factors, but for the sake of this equation, we assume that 0.027 kg/s is constant.</p></div></div></figure></div><div style="display:contents" dir="auto"><ol type="1" id="30c5e350-24ce-80d2-a896-d04165a53d84" class="numbered-list" start="3"><li><style>@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css')</style><span data-token-index="0" contenteditable="false" class="notion-text-equation-token" style="user-select:all;-webkit-user-select:all;-moz-user-select:all"><span></span><span><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>e</mi></msub></mrow><annotation encoding="application/x-tex">V_e</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span><span>﻿</span></span> is calculated through the equation of:</li></ol></div><div style="display:contents" dir="auto"><figure id="30c5e350-24ce-8072-a2d5-fae56cbb6775" class="equation"><style>@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css')</style><div class="equation-container"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>F</mi><mo>=</mo><mover accent="true"><mi>m</mi><mo>˙</mo></mover><msub><mi>V</mi><mi>e</mi></msub></mrow><annotation encoding="application/x-tex">F = ṁV_e</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">m</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1389em;"><span class="mord">˙</span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></div></figure></div><div style="display:contents" dir="auto"><p id="30c5e350-24ce-8020-b8b5-c9de1497157c" class="">With the variables each representing:</p></div><div style="display:contents" dir="auto"><p id="30c5e350-24ce-807e-88a2-c59184b6f977" class=""><strong>ṁ: </strong>Mass flow rate</p></div><div style="display:contents" dir="auto"><p id="30c5e350-24ce-8096-94ce-e96fe15dced9" class=""><style>@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css')</style><span data-token-index="0" contenteditable="false" class="notion-text-equation-token" style="user-select:all;-webkit-user-select:all;-moz-user-select:all"><span></span><span><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>e</mi></msub></mrow><annotation encoding="application/x-tex">V_e</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span><span>﻿</span></span>: Exhaust velocity</p></div><div style="display:contents" dir="auto"><p id="30c5e350-24ce-80a2-b845-d9cc7ba75659" class="">So, our mass flow rate of our engine (found above) would be around 0.027kg/s, and <em>F</em> would simply be 50. So simplifying the equation to look like this:</p></div><div style="display:contents" dir="auto"><figure id="30c5e350-24ce-80b7-9fc5-ea3701655335" class="equation"><style>@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css')</style><div class="equation-container"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>V</mi><mi>e</mi></msub><mo>=</mo><mfrac><mi>F</mi><mover accent="true"><mi>m</mi><mo>˙</mo></mover></mfrac></mrow><annotation encoding="application/x-tex">V_e = \frac{F}{ṁ}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0463em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">m</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1389em;"><span class="mord">˙</span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div></figure></div><div style="display:contents" dir="auto"><figure id="30c5e350-24ce-809d-8544-d59b3915462b" class="equation"><style>@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css')</style><div class="equation-container"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>V</mi><mi>e</mi></msub><mo>=</mo><mfrac><mn>50</mn><mn>0.027</mn></mfrac></mrow><annotation encoding="application/x-tex">V_e = \frac{50}{0.027}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">0.027</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">50</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div></figure></div><div style="display:contents" dir="auto"><p id="30c5e350-24ce-803e-9b5b-fed0eb9c993c" class="">We get <style>@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css')</style><span data-token-index="0" contenteditable="false" class="notion-text-equation-token" style="user-select:all;-webkit-user-select:all;-moz-user-select:all"><span></span><span><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>v</mi><mi>e</mi></msub></mrow><annotation encoding="application/x-tex">v_e</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">v</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span><span>﻿</span></span> to equal around 1851.8 m/s for our final exhaust velocity.</p></div><div style="display:contents" dir="ltr"><figure class="block-color-gray_background callout" style="white-space:pre-wrap;display:flex" id="30e5e350-24ce-8084-9904-efbe167352aa"><div style="font-size:1.5em"><span class="icon">💡</span></div><div style="width:100%"><div style="display:contents" dir="auto"><p id="30e5e350-24ce-8006-897a-fb474477b633" class="">Although exhaust velocity can be derived using the isentropic nozzle expansion theory, this approach requires precise knowledge of chamber pressure, combustion temperature, and exhaust gas properties — parameters not publicly available for commercial F50-6 motors. Additionally, solid composite motors produce two-phase exhaust flow, violating the ideal gas assumptions of isentropic modeling. Instead, I relied on experimentally measured thrust curves and total impulse data, ensuring that performance estimates were grounded in early testing rather than thermodynamic assumptions.</p></div></div></figure></div><div style="display:contents" dir="auto"><ol type="1" id="30e5e350-24ce-80a3-adfa-e20760d4672f" class="numbered-list" start="4"><li>To solve for <style>@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css')</style><span data-token-index="0" contenteditable="false" class="notion-text-equation-token" style="user-select:all;-webkit-user-select:all;-moz-user-select:all"><span></span><span><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>e</mi></msub></mrow><annotation encoding="application/x-tex">p_e</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">p</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span><span>﻿</span></span>, you first have to solve for </li></ol></div></details></li></ul></div><div style="display:contents" dir="auto"><ul id="30f5e350-24ce-801d-a61e-d1cb640101b8" class="toggle"><li><details open=""><summary>Multistage Performance</summary></details></li></ul></div><div style="display:contents" dir="auto"><p id="30e5e350-24ce-8071-9adc-fbf33c5a5d7e" class="">
+</p></div></div></article><span class="sans" style="font-size:14px;padding-top:2em"></span></body></html>

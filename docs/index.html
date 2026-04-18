@@ -1,139 +1,751 @@
-<!DOCTYPE html>
-<html lang="en">
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><title>Trajectory - A Rocket Portfolio</title><style>
+/* cspell:disable-file */
+/* webkit printing magic: print all background colors */
+html {
+	-webkit-print-color-adjust: exact;
+}
+* {
+	box-sizing: border-box;
+	-webkit-print-color-adjust: exact;
+}
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Model Rocketry Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+@media only screen {
+	body {
+		margin: 2em auto;
+		max-width: 900px;
+		color: rgb(55, 53, 47);
+	}
+}
 
-<body>
-    <div class="banner">
-        <div class="banner-content">
-            <h1>Model Rocketry Portfolio</h1>
-            <p>By Connor Zhou</p>
-        </div>
-    </div>
-    <nav>
-        <a href="#about">About</a> |
-        <a href="#projects">Projects</a> |
-        <a href="#roadmap">Road Map</a> |
-        <a href="git_history.html">Git History</a> |
-        <a href="media.html">Media</a> |
-        <a href="#contact">Contact</a>
-    </nav>
-    <main class="content">
-        <section id="about">
-            <h2>Welcome to My Rocketry Story</h2>
-            <p>
-                My name is Connor, and this is the story of how a simple curiosity about rockets turned into a passion
-                for building, launching, and learning—one flight at a time. I started as a high schooler in the Bay
-                Area, dreaming of the stars and tinkering with Estes kits. What began as a hobby soon became a journey
-                of discovery, failure, and triumph.
-            </p>
-        </section>
-        <section id="story">
-            <h2>From First Launch to Liftoff</h2>
-            <p>
-                My first launches were a mix of excitement and nerves. I remember the anticipation at Brigantino Park,
-                prepping my Estes Olympus for its maiden flight. The first attempt fizzled—a broken igniter wire. But
-                the second try? The rocket soared, and so did my enthusiasm. Even when things went wrong—like a
-                parachute deploying too early or a fin snapping off—I learned something new every time.
-            </p>
-            <p>
-                Each launch was a lesson. Sometimes the data logger failed, or a motor mount broke free, sending the
-                rocket tumbling. But every setback was a chance to improve: stronger glue, better 3D-printed parts,
-                smarter electronics, and a growing checklist of what to do (and what not to forget!).
-            </p>
-        </section>
-        <section id="evolution">
-            <h2>Building, Breaking, and Building Again</h2>
-            <p>
-                My rockets evolved from simple kits to custom designs—modular, 3D-printed, and packed with sensors. I
-                experimented with nose cones, fins, and payload bays, using CAD and CFD simulations to predict how each
-                tweak would affect flight. Some ideas worked; others failed spectacularly. But with every crash, I
-                rebuilt stronger and smarter.
-            </p>
-            <p>
-                The Bloodhawk, my flagship, is a testament to this process: a rocket built from lessons learned, with
-                interchangeable parts and a payload bay ready for science. Each project, from the AIM-120 to the
-                Starship, tells a chapter of this journey—each with its own challenges and victories.
-            </p>
-        </section>
-        <section id="community">
-            <h2>Why Rocketry? Why Join?</h2>
-            <p>
-                Rocketry is more than launches and landings—it's about curiosity, creativity, and community. Every
-                flight is a chance to ask "what if?" and then find out. It's about sharing the thrill of liftoff, the
-                agony of a crash, and the joy of a perfect recovery. Whether you're a student, a tinkerer, or just
-                someone who looks up at the stars and wonders, there's a place for you in this adventure.
-            </p>
-            <p>
-                If you've ever wanted to build something that touches the sky, or just want to see what happens when you
-                mix science, engineering, and a little bit of courage—join me. Let's learn, launch, and explore
-                together.
-            </p>
-        </section>
-        <section id="get-started">
-            <h2>How to Begin Your Own Journey</h2>
-            <ul>
-                <li>Start simple: Grab a beginner kit and launch with friends or family.</li>
-                <li>Document everything: Every success and failure is a step forward.</li>
-                <li>Experiment: Try new designs, materials, and ideas. Don't fear failure—embrace it.</li>
-                <li>Join a community: Clubs, online forums, and local launches are great places to learn and share.</li>
-                <li>Reach out: I love collaborating and helping new enthusiasts. <a href="#contact">Contact me!</a></li>
-            </ul>
-        </section>
-        <section id="roadmap">
-            <section id="favorite-launches">
-                <h2>Favorite Launches & Lessons</h2>
-                <ul>
-                    <li><strong>First Success:</strong> Estes Olympus, second attempt—finally liftoff! The thrill of
-                        seeing it soar was unforgettable.</li>
-                    <li><strong>First Failure:</strong> Broken igniter, then a parachute that deployed too early.
-                        Learned to double-check everything and expect the unexpected.</li>
-                    <li><strong>Custom-1:</strong> My first fully custom rocket, stable and powerful. Proved that design
-                        and simulation pay off.</li>
-                    <li><strong>Bloodhawk:</strong> A modular, 3D-printed rocket built from lessons learned. Still
-                        evolving with every launch.</li>
-                    <li><strong>Epic Crash:</strong> A motor mount broke free, sending the rocket into a wild dive.
-                        Rebuilt with stronger parts and better prep.</li>
-                    <li><strong>Telemetry Triumph:</strong> After many failed attempts, finally captured flight data
-                        that matched my simulations—proof that persistence works!</li>
-                </ul>
-                <h3>What I've Learned</h3>
-                <ul>
-                    <li>Every failure is a step forward. Document, analyze, and try again.</li>
-                    <li>3D printing and modular design make rockets more fun and repairable.</li>
-                    <li>Community and collaboration make the journey richer—don’t go it alone!</li>
-                </ul>
-            </section>
-        </section>
-        <section id="gitlog">
-            <!-- Git log and roadmap replaced by storytelling and lessons sections -->
-        </section>
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>Email: connornzhou@gmail.com<br>GitHub: <a href="https://github.com/connornzhou">connornzhou</a></p>
-        </section>
-        <svg class="rocket-svg" viewBox="0 0 64 128" xmlns="http://www.w3.org/2000/svg"
-            aria-label="Rocket illustration">
-            <g>
-                <ellipse cx="32" cy="120" rx="10" ry="6" fill="#000" opacity="0.2" />
-                <rect x="28" y="40" width="8" height="60" rx="4" fill="#b3c7f7" />
-                <polygon points="32,8 44,40 20,40" fill="#fff" stroke="#b3c7f7" stroke-width="2" />
-                <rect x="28" y="100" width="8" height="16" rx="4" fill="#ffd700" />
-                <polygon points="28,116 32,128 36,116" fill="#ff7043" />
-                <polygon points="20,60 12,80 28,80" fill="#b3c7f7" />
-                <polygon points="44,60 52,80 36,80" fill="#b3c7f7" />
-                <circle cx="32" cy="60" r="6" fill="#181c36" stroke="#ffd700" stroke-width="2" />
-            </g>
-        </svg>
-    </main>
-    <footer>
-        <p>&copy; 2026 Connor Zhou. All rights reserved.</p>
-    </footer>
-</body>
+body {
+	line-height: 1.5;
+	white-space: pre-wrap;
+}
 
-</html>
+a,
+a.visited {
+	color: inherit;
+	text-decoration: underline;
+}
+
+.pdf-relative-link-path {
+	font-size: 80%;
+	color: #444;
+}
+
+h1,
+h2,
+h3 {
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	font-weight: 600;
+	margin-bottom: 0;
+}
+
+/* Override strong tags inside headings to maintain consistent weight */
+h1 strong,
+h2 strong,
+h3 strong {
+	font-weight: 600;
+}
+
+.page-title {
+	font-size: 2.5rem;
+	font-weight: 700;
+	margin-top: 0;
+	margin-bottom: 0.75em;
+}
+
+h1 {
+	font-size: 1.875rem;
+	margin-top: 1.875rem;
+}
+
+h2 {
+	font-size: 1.5rem;
+	margin-top: 1.5rem;
+}
+
+h3 {
+	font-size: 1.25rem;
+	margin-top: 1.25rem;
+}
+
+.source {
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	padding: 1.5em;
+	word-break: break-all;
+}
+
+.callout {
+	border-radius: 10px;
+	padding: 1rem;
+}
+
+figure {
+	margin: 1.25em 0;
+	page-break-inside: avoid;
+}
+
+figcaption {
+	opacity: 0.5;
+	font-size: 85%;
+	margin-top: 0.5em;
+}
+
+mark {
+	background-color: transparent;
+}
+
+.indented {
+	padding-left: 1.5em;
+}
+
+hr {
+	background: transparent;
+	display: block;
+	width: 100%;
+	height: 1px;
+	visibility: visible;
+	border: none;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+img {
+	max-width: 100%;
+}
+
+@media only print {
+	img {
+		max-height: 100vh;
+		object-fit: contain;
+	}
+
+	table.collection-content {
+		width: 100%;
+		table-layout: fixed;
+	}
+
+	table.collection-content th,
+	table.collection-content td {
+		overflow-wrap: anywhere;
+	}
+
+	table.collection-content td > .user,
+	table.collection-content td > time {
+		white-space: pre-wrap;
+	}
+}
+
+@page {
+	margin: 1in;
+}
+
+.collection-content-wrapper {
+	overflow-x: auto;
+}
+
+@media only print {
+	.collection-content-wrapper {
+		overflow-x: visible;
+	}
+}
+
+.collection-content {
+	font-size: 0.875rem;
+}
+
+.collection-content td {
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.column-list {
+	display: flex;
+	gap: 46px;
+}
+
+.column {
+	min-width: 0;
+	overflow: hidden;
+}
+
+.column > *:first-child {
+	margin-top: 0;
+}
+
+.table_of_contents-item {
+	display: block;
+	font-size: 0.875rem;
+	line-height: 1.3;
+	padding: 0.125rem;
+}
+
+.table_of_contents-indent-1 {
+	margin-left: 1.5rem;
+}
+
+.table_of_contents-indent-2 {
+	margin-left: 3rem;
+}
+
+.table_of_contents-indent-3 {
+	margin-left: 4.5rem;
+}
+
+.table_of_contents-link {
+	text-decoration: none;
+	opacity: 0.7;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.18);
+}
+
+table,
+th,
+td {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+table {
+	border-collapse: collapse;
+	border-left: none;
+	border-right: none;
+}
+
+th,
+td {
+	font-weight: normal;
+	padding: 0.25em 0.5em;
+	line-height: 1.5;
+	min-height: 1.5em;
+	text-align: left;
+}
+
+th {
+	color: rgba(55, 53, 47, 0.6);
+}
+
+ol,
+ul {
+	margin: 0;
+	margin-block-start: 0.6em;
+	margin-block-end: 0.6em;
+}
+
+li > ol:first-child,
+li > ul:first-child {
+	margin-block-start: 0.6em;
+}
+
+ul > li {
+	list-style: disc;
+}
+
+ul.to-do-list {
+	padding-inline-start: 0;
+}
+
+ul.to-do-list > li {
+	list-style: none;
+}
+
+.to-do-children-checked {
+	text-decoration: line-through;
+	opacity: 0.375;
+}
+
+ul.toggle > li {
+	list-style: none;
+}
+
+ul {
+	padding-inline-start: 1.7em;
+}
+
+ul > li {
+	padding-left: 0.1em;
+}
+
+ol {
+	padding-inline-start: 1.6em;
+}
+
+ol.numbered-list.numbered-list-digits-2 {
+	padding-inline-start: 2em;
+}
+
+ol.numbered-list.numbered-list-digits-3plus {
+	padding-inline-start: 2.4em;
+}
+
+ol > li {
+	padding-left: 0.2em;
+}
+
+.mono ol {
+	padding-inline-start: 2em;
+}
+
+.mono ol > li {
+	text-indent: -0.4em;
+}
+
+.toggle {
+	padding-inline-start: 0em;
+	list-style-type: none;
+}
+
+/* Indent toggle children */
+.toggle > li > details {
+	padding-left: 1.7em;
+}
+
+.toggle > li > details > summary {
+	margin-left: -1.1em;
+}
+
+.selected-value {
+	display: inline-block;
+	padding: 0 0.5em;
+	background: rgba(206, 205, 202, 0.5);
+	border-radius: 3px;
+	margin-right: 0.5em;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+	white-space: nowrap;
+}
+
+.collection-title {
+	display: inline-block;
+	margin-right: 1em;
+}
+
+.page-description {
+	margin-bottom: 2em;
+}
+
+.simple-table {
+	margin-top: 1em;
+	font-size: 0.875rem;
+	empty-cells: show;
+}
+.simple-table td {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table th {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table-header-color {
+	background: rgb(247, 246, 243);
+	color: black;
+}
+.simple-table-header {
+	font-weight: 500;
+}
+
+time {
+	opacity: 0.5;
+}
+
+.icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	max-width: 1.2em;
+	max-height: 1.2em;
+	text-decoration: none;
+	vertical-align: text-bottom;
+	margin-right: 0.5em;
+}
+
+img.icon {
+	border-radius: 3px;
+}
+
+.callout img.notion-static-icon {
+	width: 1em;
+	height: 1em;
+}
+
+.callout p {
+	margin: 0;
+}
+
+.callout h1,
+.callout h2,
+.callout h3 {
+	margin: 0 0 0.6rem;
+}
+
+.user-icon {
+	width: 1.5em;
+	height: 1.5em;
+	border-radius: 100%;
+	margin-right: 0.5rem;
+}
+
+.user-icon-inner {
+	font-size: 0.8em;
+}
+
+.text-icon {
+	border: 1px solid #000;
+	text-align: center;
+}
+
+.page-cover-image {
+	display: block;
+	object-fit: cover;
+	width: 100%;
+	max-height: 30vh;
+}
+
+.page-header-icon {
+	font-size: 3rem;
+	margin-bottom: 1rem;
+}
+
+.page-header-icon-with-cover {
+	margin-top: -0.72em;
+	margin-left: 0.07em;
+}
+
+.page-header-icon img {
+	border-radius: 3px;
+}
+
+.link-to-page {
+	margin: 1em 0;
+	padding: 0;
+	border: none;
+	font-weight: 500;
+}
+
+p > .user {
+	opacity: 0.5;
+}
+
+td > .user,
+td > time {
+	white-space: nowrap;
+}
+
+input[type="checkbox"] {
+	transform: scale(1.5);
+	margin-right: 0.6em;
+	vertical-align: middle;
+}
+
+p {
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+
+.image {
+	border: none;
+	margin: 1.5em 0;
+	padding: 0;
+	border-radius: 0;
+	text-align: center;
+}
+
+.code,
+code {
+	background: rgba(135, 131, 120, 0.15);
+	border-radius: 3px;
+	padding: 0.2em 0.4em;
+	border-radius: 3px;
+	font-size: 85%;
+	tab-size: 2;
+}
+
+code {
+	color: #eb5757;
+}
+
+.code {
+	padding: 1.5em 1em;
+}
+
+.code-wrap {
+	white-space: pre-wrap;
+	word-break: break-all;
+}
+
+.code > code {
+	background: none;
+	padding: 0;
+	font-size: 100%;
+	color: inherit;
+}
+
+blockquote {
+	font-size: 1em;
+	margin: 1em 0;
+	padding-left: 1em;
+	border-left: 3px solid rgb(55, 53, 47);
+}
+
+blockquote.quote-large {
+	font-size: 1.25em;
+}
+
+.bookmark {
+	text-decoration: none;
+	max-height: 8em;
+	padding: 0;
+	display: flex;
+	width: 100%;
+	align-items: stretch;
+}
+
+.bookmark-title {
+	font-size: 0.85em;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	height: 1.75em;
+	white-space: nowrap;
+}
+
+.bookmark-text {
+	display: flex;
+	flex-direction: column;
+}
+
+.bookmark-info {
+	flex: 4 1 180px;
+	padding: 12px 14px 14px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.bookmark-image {
+	width: 33%;
+	flex: 1 1 180px;
+	display: block;
+	position: relative;
+	object-fit: cover;
+	border-radius: 1px;
+}
+
+.bookmark-description {
+	color: rgba(55, 53, 47, 0.6);
+	font-size: 0.75em;
+	overflow: hidden;
+	max-height: 4.5em;
+	word-break: break-word;
+}
+
+.bookmark-href {
+	font-size: 0.75em;
+	margin-top: 0.25em;
+}
+
+.sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol"; }
+.code { font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace; }
+.serif { font-family: Lyon-Text, Georgia, ui-serif, serif; }
+.mono { font-family: iawriter-mono, Nitti, Menlo, Courier, monospace; }
+.pdf .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK JP'; }
+.pdf:lang(zh-CN) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK SC'; }
+.pdf:lang(zh-TW) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK TC'; }
+.pdf:lang(ko-KR) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK KR'; }
+.pdf .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.pdf .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK JP'; }
+.pdf:lang(zh-CN) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK SC'; }
+.pdf:lang(zh-TW) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK TC'; }
+.pdf:lang(ko-KR) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK KR'; }
+.pdf .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.highlight-default {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.highlight-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.highlight-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.highlight-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.highlight-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.highlight-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.highlight-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.highlight-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.highlight-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.highlight-default_background {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray_background {
+	background: rgba(42, 28, 0, 0.07);
+}
+.highlight-brown_background {
+	background: rgba(139, 46, 0, 0.086);
+}
+.highlight-orange_background {
+	background: rgba(224, 101, 1, 0.129);
+}
+.highlight-yellow_background {
+	background: rgba(211, 168, 0, 0.137);
+}
+.highlight-teal_background {
+	background: rgba(0, 100, 45, 0.09);
+}
+.highlight-blue_background {
+	background: rgba(0, 124, 215, 0.094);
+}
+.highlight-purple_background {
+	background: rgba(102, 0, 178, 0.078);
+}
+.highlight-pink_background {
+	background: rgba(197, 0, 93, 0.086);
+}
+.highlight-red_background {
+	background: rgba(223, 22, 0, 0.094);
+}
+.block-color-default {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.block-color-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.block-color-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.block-color-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.block-color-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.block-color-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.block-color-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.block-color-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.block-color-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.block-color-default_background {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray_background {
+	background: rgba(240, 239, 237, 1);
+}
+.block-color-brown_background {
+	background: rgba(245, 237, 233, 1);
+}
+.block-color-orange_background {
+	background: rgba(251, 235, 222, 1);
+}
+.block-color-yellow_background {
+	background: rgba(249, 243, 220, 1);
+}
+.block-color-teal_background {
+	background: rgba(232, 241, 236, 1);
+}
+.block-color-blue_background {
+	background: rgba(229, 242, 252, 1);
+}
+.block-color-purple_background {
+	background: rgba(243, 235, 249, 1);
+}
+.block-color-pink_background {
+	background: rgba(250, 233, 241, 1);
+}
+.block-color-red_background {
+	background: rgba(252, 233, 231, 1);
+}
+.select-value-color-default { background-color: rgba(42, 28, 0, 0.07); }
+.select-value-color-gray { background-color: rgba(28, 19, 1, 0.11); }
+.select-value-color-brown { background-color: rgba(127, 51, 0, 0.156); }
+.select-value-color-orange { background-color: rgba(196, 88, 0, 0.203); }
+.select-value-color-yellow { background-color: rgba(209, 156, 0, 0.282); }
+.select-value-color-green { background-color: rgba(0, 96, 38, 0.156); }
+.select-value-color-blue { background-color: rgba(0, 118, 217, 0.203); }
+.select-value-color-purple { background-color: rgba(92, 0, 163, 0.141); }
+.select-value-color-pink { background-color: rgba(183, 0, 78, 0.152); }
+.select-value-color-red { background-color: rgba(206, 24, 0, 0.164); }
+
+.checkbox {
+	display: inline-flex;
+	vertical-align: text-bottom;
+	width: 16;
+	height: 16;
+	background-size: 16px;
+	margin-left: 2px;
+	margin-right: 5px;
+}
+
+.checkbox-on {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%2358A9D7%22%2F%3E%0A%3Cpath%20d%3D%22M6.71429%2012.2852L14%204.9995L12.7143%203.71436L6.71429%209.71378L3.28571%206.2831L2%207.57092L6.71429%2012.2852Z%22%20fill%3D%22white%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+
+.checkbox-off {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20x%3D%220.75%22%20y%3D%220.75%22%20width%3D%2214.5%22%20height%3D%2214.5%22%20fill%3D%22white%22%20stroke%3D%22%2336352F%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+	
+</style></head><body><article id="2695e350-24ce-8096-9cd3-e4e6bc4cdfcc" class="page sans"><header><img class="page-cover-image" src="https://images.unsplash.com/photo-1457364887197-9150188c107b?ixlib=rb-4.1.0&amp;q=85&amp;fm=jpg&amp;crop=entropy&amp;cs=srgb" style="object-position:center 7.679999999999998%"/><div class="page-header-icon page-header-icon-with-cover"><img class="icon notion-static-icon" src="https://www.notion.so/icons/rocket_gray.svg"/></div><h1 class="page-title" dir="auto">Trajectory - A Rocket Portfolio</h1><p class="page-description" dir="auto"></p></header><div class="page-body"><div style="display:contents" dir="auto"><hr id="2695e350-24ce-818e-bda2-ea2708c3b6dc"/></div><div style="display:contents" dir="ltr"><div id="26d5e350-24ce-8061-93c0-ce79d4ad3b3f" class="collection-content"><h4 class="collection-title">Directory:</h4><div class="collection-content-wrapper"><table class="collection-content"><thead><tr><th><span class="icon property-icon"><img src="https://www.notion.so/icons/font_gray.svg" style="width:14px;height:14px;display:block"/></span>Name</th></tr></thead><tbody><tr id="26d5e350-24ce-80cd-8c6c-ed036122cb00"><td class="cell-title"><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Directory/Projects%20&amp;%20Builds%2026d5e35024ce80cd8c6ced036122cb00.html">Projects &amp; Builds</a></td></tr><tr id="26d5e350-24ce-807d-90be-cece42315c39"><td class="cell-title"><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Directory/CAD%20Models%2026d5e35024ce807d90becece42315c39.html">CAD Models</a></td></tr><tr id="26d5e350-24ce-802f-adc6-e706c9aa75c4"><td class="cell-title"><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Directory/Digital%20Optimization%20&amp;%20Calculations%2026d5e35024ce802fadc6e706c9aa75c4.html">Digital Optimization &amp; Calculations</a></td></tr><tr id="26d5e350-24ce-80c6-b050-e5b00436071c"><td class="cell-title"><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Directory/Simulations%2026d5e35024ce80c6b050e5b00436071c.html">Simulations</a></td></tr><tr id="26d5e350-24ce-8021-8d64-e7042a9ddaf5"><td class="cell-title"><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Directory/Aerodynamics%20&amp;%20CFD%2026d5e35024ce80218d64e7042a9ddaf5.html">Aerodynamics &amp; CFD</a></td></tr><tr id="26d5e350-24ce-80fa-b384-dc5def061866"><td class="cell-title"><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Directory/Telemetry%20&amp;%20Code%2026d5e35024ce80fab384dc5def061866.html">Telemetry &amp; Code</a></td></tr><tr id="26d5e350-24ce-807d-bf69-ca16c43487f1"><td class="cell-title"><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Directory/Visuals%20&amp;%20Images%2026d5e35024ce807dbf69ca16c43487f1.html">Visuals &amp; Images</a></td></tr><tr id="26d5e350-24ce-8014-9338-cc90123fd072"><td class="cell-title"><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Directory/Research%20&amp;%20Theory%2026d5e35024ce80149338cc90123fd072.html">Research &amp; Theory</a></td></tr></tbody></table></div><br/><br/></div></div><div style="display:contents" dir="auto"><h1 id="2695e350-24ce-81b7-ab9e-dd8c201bcb5d" class=""><strong>A little about me… 😎</strong></h1></div><div style="display:contents" dir="auto"><p id="2695e350-24ce-81bb-8e7c-c298cfc10803" class=""><strong>Welcome to my model rocketry portfolio!</strong></p></div><div style="display:contents" dir="auto"><p id="26d5e350-24ce-800d-903e-da0066a4dbcc" class="">This repository showcases my journey designing, building, and launching model rockets. You&#x27;ll find CAD models, 3D-printed parts, analysis, and code for each project.<div class="indented"><div style="display:contents" dir="auto"><p id="26d5e350-24ce-80d7-94ee-e5275586029c" class="">I&#x27;m Connor, a high school sophomore using rocketry to build engineering foundations. Based in the Bay Area, I&#x27;m a NAR member with three years and ~20 launches of experience. I participate in launches at Hollister and Snow Ranch when possible. My current goal: earning my Level 1 certification for higher-impulse motors.</p></div><div style="display:contents" dir="auto"><p id="26d5e350-24ce-8063-8bd1-c918f4493522" class="">Beyond rocketry, I have two other passions:</p></div><div style="display:contents" dir="auto"><h2 id="26d5e350-24ce-80d4-8d28-fd0605791945" class="block-color-blue_background"><strong>Varsity Robotics</strong></h2></div><div style="display:contents" dir="auto"><p id="26d5e350-24ce-8062-8080-c6ed386dee19" class="">I&#x27;m on my high school&#x27;s varsity robotics team, specializing in mechanical design. We compete in the FIRST Robotics Competition (FTC), building competition robots under tight deadlines. My focus areas:</p></div><div style="display:contents" dir="auto"><ul id="26d5e350-24ce-8005-a45c-c0f3452b26c7" class="block-color-blue_background bulleted-list"><li style="list-style-type:disc">Creating efficient drive systems with CAD and 3D printing</li></ul></div><div style="display:contents" dir="auto"><ul id="26d5e350-24ce-8076-ae47-c4a5000287a9" class="block-color-blue_background bulleted-list"><li style="list-style-type:disc">Fabricating custom parts and complex mechanisms</li></ul></div><div style="display:contents" dir="auto"><ul id="26d5e350-24ce-80d2-bc5d-d4a89fe6e28b" class="block-color-blue_background bulleted-list"><li style="list-style-type:disc">Developing mechanical subsystems for specific challenges</li></ul></div><div style="display:contents" dir="auto"><p id="2d45e350-24ce-8013-a4a1-f0e4ef3bee02" class="">
+</p></div><div style="display:contents" dir="auto"><h2 id="26d5e350-24ce-8021-ae22-cfcbcdbfdb3d" class="block-color-teal_background">Mountain &amp; Road Biking</h2></div><div style="display:contents" dir="auto"><p id="26d5e350-24ce-8030-afd2-fd888f790549" class="">When not building, I&#x27;m like to go biking in the South Bay:</p></div><div style="display:contents" dir="auto"><ul id="26d5e350-24ce-8085-8e9a-fe9cd6c4da1a" class="block-color-teal_background bulleted-list"><li style="list-style-type:disc">Mount Umunhum: 9.5 miles, 3,500+ feet elevation, spectacular views</li></ul></div><div style="display:contents" dir="auto"><ul id="26d5e350-24ce-806c-a8be-e4bd77d29956" class="block-color-teal_background bulleted-list"><li style="list-style-type:disc">Mount Hamilton: 18-mile climb to Lick Observatory</li></ul></div><div style="display:contents" dir="auto"><ul id="26d5e350-24ce-80e0-9b97-e66504952ac6" class="block-color-teal_background bulleted-list"><li style="list-style-type:disc">Off-road trails: fun downhills and challenging terrain</li></ul></div><div style="display:contents" dir="auto"><p id="26d5e350-24ce-8090-90ea-f61943aecf44" class="">Cycling provides a good way for me to get exercise and clear my mind</p></div></div></p></div><div style="display:contents" dir="ltr"><figure class="block-color-gray_background callout" style="white-space:pre-wrap;display:flex" id="26f5e350-24ce-8063-8bb9-d1470bc97513"><div style="font-size:1.5em"><span class="icon">💡</span></div><div style="width:100%"><div style="display:contents" dir="auto"><p id="26d5e350-24ce-809e-bb46-cf88b2a0f9c4" class="">My current flagship rocket is the Crimson Dragon - details in the projects section below.</p></div><div style="display:contents" dir="auto"><p id="26f5e350-24ce-802f-b44f-f66165a27fa0" class="">About this repository:<br/>• Introduction to who I am, what I&#x27;ve built, and my goals<br/>• Organized by project stages with overview documents under /proj<br/>• Written to be beginner-friendly, though some technical terms are included</p></div><div style="display:contents" dir="auto"><p id="26f5e350-24ce-80d2-8a1e-cfc068add44b" class="">(Note: some content published from my earlier account; all new updates published here)</p></div><div style="display:contents" dir="auto"><p id="26f5e350-24ce-809f-bab0-e24b012e313d" class="">Interested in collaboration? See contact information at the bottom of the page</p></div></div></figure></div><div style="display:contents" dir="auto"><hr id="26d5e350-24ce-80ac-b751-c789b63b1604"/></div><div style="display:contents" dir="auto"><h1 id="3435e350-24ce-804b-8f32-ead498d1868b" class="">Hi! I’m Kaeden</h1></div><div style="display:contents" dir="auto"><p id="3435e350-24ce-80c5-971d-ff5d7787ce41" class="">I’m Kaeden. I’m also a high school sophomore, and I’m interested in using engineering to create meaningful projects. I love using CAD models to create 3D-printed objects that I can use in my personal projects.</p></div><div style="display:contents" dir="auto"><h3 id="3435e350-24ce-80c9-996c-d1456b18334c" class="block-color-red_background">Robotics Engineering</h3></div><div style="display:contents" dir="auto"><p id="3435e350-24ce-8084-ad5a-dd17827c2f09" class="">I’ve taken a range of courses in engineering and robotics engineering, and I’m excited to keep building on that foundation through hands-on, real-world projects. My goal is to integrate thoughtful design with practical building to create solutions that make a positive impact in my community.</p></div><div style="display:contents" dir="auto"><h3 id="3435e350-24ce-80f8-8107-f60842863e0c" class="block-color-orange_background">After Hours</h3></div><div style="display:contents" dir="auto"><p id="3435e350-24ce-8042-9542-e6d6d2a8ac31" class="">I love to stay active and keep a consistent routine. It helps me stay focused, manage stress, and bring more energy into school and engineering projects.</p></div><div style="display:contents" dir="auto"><ul id="3435e350-24ce-807a-bc26-f7b83fae24a5" class="bulleted-list"><li style="list-style-type:disc">Competitive tennis (training + matches)</li></ul></div><div style="display:contents" dir="auto"><ul id="3435e350-24ce-80a7-9567-dcbeb655d4e0" class="bulleted-list"><li style="list-style-type:disc">Runs for endurance and recovery (also to unwind from a rough day)</li></ul></div><div style="display:contents" dir="auto"><ul id="3435e350-24ce-80f7-a305-cfa6d4e37ec0" class="bulleted-list"><li style="list-style-type:disc">Working out to build strength</li></ul></div><div style="display:contents" dir="auto"><h1 id="2a45e350-24ce-80e6-9b6a-f8e8b53a9ced" class="block-color-gray_background">Introduction to the Directory - (Click arrow link for quick access)</h1></div><div style="display:contents" dir="auto"><p id="2a45e350-24ce-804c-82d9-cdf40cf1b68d" class="">Below is an overview of each category:</p></div><div style="display:contents" dir="auto"><p id="2a45e350-24ce-804b-ba35-e80b61f4c3b9" class="">
+</p></div><div style="display:contents" dir="auto"><ol type="1" id="2a45e350-24ce-8048-ba50-df5fa0295f61" class="numbered-list" start="1"><li>🚀 <strong>Projects &amp; Builds </strong><strong><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Directory/Projects%20&amp;%20Builds%2026d5e35024ce80cd8c6ced036122cb00.html">—&gt;</a></strong></li></ol></div><div style="display:contents" dir="auto"><p id="2a45e350-24ce-8022-92bf-fc62474135bc" class="">Build logs, assembly docs, flight results, lessons learned</p></div><div style="display:contents" dir="auto"><hr id="2a45e350-24ce-8067-b49a-cf630f8dce5f"/></div><div style="display:contents" dir="auto"><ol type="1" id="2a45e350-24ce-805d-b68f-f0f28745c387" class="numbered-list" start="2"><li>📊 <strong>Simulations </strong><strong><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Directory/Simulations%2026d5e35024ce80c6b050e5b00436071c.html">—&gt;</a></strong></li></ol></div><div style="display:contents" dir="auto"><p id="2a45e350-24ce-800e-a657-cf38e6b5cdca" class="">OpenRocket + flight predictions for stability, altitude, recovery behavior</p></div><div style="display:contents" dir="auto"><hr id="2a45e350-24ce-806c-aa72-c3516ea52fd5"/></div><div style="display:contents" dir="auto"><ol type="1" id="2a45e350-24ce-809a-ac04-c44b16f0ba69" class="numbered-list" start="3"><li>🧪 <strong>CFD Sims </strong><strong><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Directory/Aerodynamics%20&amp;%20CFD%2026d5e35024ce80218d64e7042a9ddaf5.html">—&gt;</a></strong></li></ol></div><div style="display:contents" dir="auto"><p id="2a45e350-24ce-808c-b2ff-d4c30aaf91ee" class="">Drag, pressure, airflow analysis to optimize shapes before printing anything</p></div><div style="display:contents" dir="auto"><hr id="2a45e350-24ce-804a-9269-d11525d373a2"/></div><div style="display:contents" dir="auto"><ol type="1" id="2a45e350-24ce-80b1-91a6-e6588fd54ef1" class="numbered-list" start="4"><li>🛠 <strong>CAD </strong><strong><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Directory/CAD%20Models%2026d5e35024ce807d90becece42315c39.html">—&gt;</a></strong></li></ol></div><div style="display:contents" dir="auto"><p id="2a45e350-24ce-8064-8aaf-f914fc267e8b" class="">Fusion/Onshape models for parts, airframes, mounts, and assemblies</p></div><div style="display:contents" dir="auto"><hr id="2a45e350-24ce-8080-8b56-deddc9951259"/></div><div style="display:contents" dir="auto"><ol type="1" id="2a45e350-24ce-805a-a293-f178eac74aec" class="numbered-list" start="5"><li>🧠 <strong>Notes </strong><strong><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Directory/Research%20&amp;%20Theory%2026d5e35024ce80149338cc90123fd072.html">—&gt;</a></strong></li></ol></div><div style="display:contents" dir="auto"><p id="2a45e350-24ce-80d8-8833-ebb9df4a8e08" class="">Raw thoughts, questions, math</p></div><div style="display:contents" dir="auto"><hr id="2a45e350-24ce-8090-8cee-c56e198afd17"/></div><div style="display:contents" dir="auto"><ol type="1" id="30c5e350-24ce-805f-8956-ebadbd4a79f4" class="numbered-list" start="6"><li>🔌 <strong>Telemetry</strong> <a href="Trajectory%20-%20A%20Rocket%20Portfolio/Directory/Telemetry%20&amp;%20Code%2026d5e35024ce80fab384dc5def061866.html">—&gt;</a></li></ol></div><div style="display:contents" dir="auto"><p id="30c5e350-24ce-80ff-8026-fe1fd5d0096f" class="">Flight computers and cameras onboard rocket</p></div><div style="display:contents" dir="auto"><hr id="30c5e350-24ce-8001-9c25-c55e9134daf7"/></div><div style="display:contents" dir="auto"><ol type="1" id="30c5e350-24ce-8027-905b-c80cf46bea5b" class="numbered-list" start="7"><li><strong>Digital Optimization </strong><strong><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Directory/Digital%20Optimization%20&amp;%20Calculations%2026d5e35024ce802fadc6e706c9aa75c4.html">—&gt;</a></strong></li></ol></div><div style="display:contents" dir="auto"><p id="30c5e350-24ce-8017-8933-d2afb8f7e87e" class="">Openrocket digital designs combined with simulations</p></div><div style="display:contents" dir="auto"><h1 id="2695e350-24ce-81e6-a470-e08248b77786" class="block-color-orange_background">Timeline &amp; Milestones ♣︎</h1></div><div style="display:contents" dir="auto"><p id="2895e350-24ce-8088-a30d-e27dcb06738c" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2895e350-24ce-8096-bf7f-d402603dc294" class="">2022 — First Launch (Farmington, CA)</p></div><div style="display:contents" dir="auto"><ul id="28c5e350-24ce-809d-b5fc-f4baecf73ed5" class="bulleted-list"><li style="list-style-type:disc">Kit-built rocket, ~500 ft flight</li></ul></div><div style="display:contents" dir="auto"><ul id="28c5e350-24ce-807b-868b-f7892966d779" class="bulleted-list"><li style="list-style-type:disc">Learned recovery system fundamentals</li></ul></div><div style="display:contents" dir="auto"><p id="2895e350-24ce-80f1-b873-e10f6745fa7b" class="">2023 — Stratos</p></div><div style="display:contents" dir="auto"><ul id="28c5e350-24ce-8015-ad80-ecd4f41e9509" class="bulleted-list"><li style="list-style-type:disc">Reached ~1,000–1,200 ft</li></ul></div><div style="display:contents" dir="auto"><ul id="28c5e350-24ce-8097-a534-d3fb255723ed" class="bulleted-list"><li style="list-style-type:disc">Scratch-built rocket, used 3D printing for a modular flight bay</li></ul></div><div style="display:contents" dir="auto"><ul id="28c5e350-24ce-8031-81ab-c505422fbdce" class="bulleted-list"><li style="list-style-type:disc">First 3D-printed body components and introduced telemetry and altimeter</li></ul></div><div style="display:contents" dir="auto"><p id="2895e350-24ce-80e1-bf3e-ebc194ee02af" class="">2024 — Bloodhawk Project</p></div><div style="display:contents" dir="auto"><ul id="28c5e350-24ce-807f-9dc1-e836a00af68b" class="bulleted-list"><li style="list-style-type:disc">Full 3D-printed design, save body tubes and parachute</li></ul></div><div style="display:contents" dir="auto"><ul id="28c5e350-24ce-80bd-a172-d06cf470b03a" class="bulleted-list"><li style="list-style-type:disc">Achieved 1,500 ft; first 3D-printed body components </li></ul></div><div style="display:contents" dir="auto"><ul id="28c5e350-24ce-8055-85aa-e76d21e38676" class="bulleted-list"><li style="list-style-type:disc">Dual-deployment recovery</li></ul></div><div style="display:contents" dir="auto"><p id="2895e350-24ce-80e3-b4d0-c178dc41d05f" class="">2025 — Level 1 Prep + 1 Mile Roadmap</p></div><div style="display:contents" dir="auto"><ul id="28c5e350-24ce-80c9-b893-df3d8b67b392" class="bulleted-list"><li style="list-style-type:disc">Designing larger airframe and portfolio for revision history</li></ul></div><div style="display:contents" dir="auto"><ul id="28c5e350-24ce-8005-8f0f-cbf806d9a1c6" class="bulleted-list"><li style="list-style-type:disc">Avionics testing and CFD simulation work</li></ul></div><div style="display:contents" dir="auto"><p id="2a45e350-24ce-800c-8b6a-d5f74f2d6fec" class="">
+</p></div><div style="display:contents" dir="auto"><hr id="2a45e350-24ce-80f1-9e2f-f32c6a4d0025"/></div><div style="display:contents" dir="auto"><h1 id="2a45e350-24ce-8039-b999-e22f425bb8fd" class="">To-Do List / Concepts</h1></div><div style="display:contents" dir="ltr"><figure class="block-color-default_background callout" style="white-space:pre-wrap;display:flex" id="2a45e350-24ce-8057-ad7d-dae3eda961c8"><div style="width:100%"><div style="display:contents" dir="ltr"><div id="2a45e350-24ce-8138-8c3f-e7ebb9014263" class="collection-content"><h4 class="collection-title">Not Started</h4><div class="collection-content-wrapper"><table class="collection-content"><thead><tr><th><span class="icon property-icon"><img src="https://www.notion.so/icons/font_gray.svg" style="width:14px;height:14px;display:block"/></span>Idea name</th><th><span class="icon property-icon"><img src="https://www.notion.so/icons/arrow-circle-down_gray.svg" style="width:14px;height:14px;display:block"/></span>Category</th><th><span class="icon property-icon"><img src="https://www.notion.so/icons/description_gray.svg" style="width:14px;height:14px;display:block"/></span>Description</th></tr></thead><tbody><tr id="2a45e350-24ce-817f-8867-e050d0845d6e"><td class="cell-title"><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Not%20Started/CAD%20Engine%20Tube%202a45e35024ce817f8867e050d0845d6e.html"><img class="icon notion-static-icon" src="https://www.notion.so/icons/thought_gray.svg"/>CAD Engine Tube</a></td><td class="cell-q=~&lt;"><span class="selected-value select-value-color-orange">Rocketry</span></td><td class="cell-aest">Design sloping tube since current engine lock ring doesn’t fit due to increased tube thickness</td></tr><tr id="2a45e350-24ce-813e-b164-c8703c8443a2"><td class="cell-title"><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Not%20Started/CFD%20Screenshots%20Into%20Repo%202a45e35024ce813eb164c8703c8443a2.html"><img class="icon notion-static-icon" src="https://www.notion.so/icons/thought_gray.svg"/>CFD Screenshots Into Repo</a></td><td class="cell-q=~&lt;"><span class="selected-value select-value-color-orange">Rocketry</span></td><td class="cell-aest">Upload updated CFD simulations and diagrams into the repo and future Notion page since any more projects have not been uploaded since</td></tr><tr id="2a45e350-24ce-810d-abf0-c64ce68c05f7"><td class="cell-title"><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Not%20Started/Upload%20Specific%20Designs%202a45e35024ce810dabf0c64ce68c05f7.html"><img class="icon notion-static-icon" src="https://www.notion.so/icons/thought_gray.svg"/>Upload Specific Designs</a></td><td class="cell-q=~&lt;"><span class="selected-value select-value-color-orange">Rocketry</span></td><td class="cell-aest">In proj, make uploads about the individual versions of each designed parts, as well as failure analysis if applicable. (From CAD software as well)</td></tr><tr id="2a45e350-24ce-811c-a049-e91c44ef0e1e"><td class="cell-title"><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Not%20Started/Change%20Explanation%202a45e35024ce811ca049e91c44ef0e1e.html"><img class="icon notion-static-icon" src="https://www.notion.so/icons/thought_gray.svg"/>Change Explanation</a></td><td class="cell-q=~&lt;"><span class="selected-value select-value-color-orange">Rocketry</span></td><td class="cell-aest">Explain the differences and upgrades between each iteration of part/project</td></tr><tr id="2a45e350-24ce-812e-9e09-d0af7f28ebf0"><td class="cell-title"><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Not%20Started/Update%20Roadmap%202a45e35024ce812e9e09d0af7f28ebf0.html"><img class="icon notion-static-icon" src="https://www.notion.so/icons/thought_gray.svg"/>Update Roadmap</a></td><td class="cell-q=~&lt;"><span class="selected-value select-value-color-orange">Rocketry</span></td><td class="cell-aest">Refresh the repo roadmap to be up to date on all of the events that are happening while rocket is not being built</td></tr><tr id="2a45e350-24ce-8169-9124-c85e992ef7e3"><td class="cell-title"><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Not%20Started/3D%20Print%20with%20Raspberry%20Pi%202a45e35024ce81699124c85e992ef7e3.html"><img class="icon notion-static-icon" src="https://www.notion.so/icons/thought_gray.svg"/>3D Print with Raspberry Pi</a></td><td class="cell-q=~&lt;"><span class="selected-value select-value-color-purple">Engineering</span></td><td class="cell-aest">Be able to link the 3D printer to a remote USB to have the ability to 3d print remotely</td></tr><tr id="2a45e350-24ce-81eb-9e83-ee19d22f6811"><td class="cell-title"><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Not%20Started/Design%20Notion%20Page%202a45e35024ce81eb9e83ee19d22f6811.html"><img class="icon notion-static-icon" src="https://www.notion.so/icons/thought_gray.svg"/>Design Notion Page</a></td><td class="cell-q=~&lt;"><span class="selected-value select-value-color-purple">Engineering</span></td><td class="cell-aest">Design a custom Notion page to try to make the rocketry github repo more user friendly and easy to read</td></tr><tr id="2a45e350-24ce-81c8-8b8a-dcf548f14289"><td class="cell-title"><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Not%20Started/Launch%20a%20Travel%20Notion%20template%202a45e35024ce81c88b8adcf548f14289.html"><img class="icon notion-static-icon" src="https://www.notion.so/icons/thought_gray.svg"/>Launch a Travel Notion template</a></td><td class="cell-q=~&lt;"><span class="selected-value select-value-color-purple">Engineering</span></td><td class="cell-aest">Design modular screw system that allows for the inter-linking of modular rocket parts</td></tr></tbody></table></div><br/><br/></div></div></div></figure></div><div style="display:contents" dir="auto"><p id="2895e350-24ce-8067-a306-d270343a3663" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="26c5e350-24ce-8073-a95e-c7f56366298b" class="image" style="text-align:center"><a href="Trajectory%20-%20A%20Rocket%20Portfolio/3584bc6e-b46d-48a6-8593-152b28fdf1cb.png"><img style="width:1056px" src="Trajectory%20-%20A%20Rocket%20Portfolio/3584bc6e-b46d-48a6-8593-152b28fdf1cb.png"/></a><figcaption>2022 Launch in Farmington, California</figcaption></figure></div><div style="display:contents" dir="auto"><h1 id="2695e350-24ce-8191-ac06-f8bd949fe89f" class="block-color-yellow_background"><strong>Key Skills &amp; Tools ✂︎</strong></h1></div><div style="display:contents" dir="auto"><h3 id="2735e350-24ce-8099-ad54-cd0138877365" class=""><strong>Skills</strong></h3></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8082-9d85-df1e90278bd9" class="bulleted-list"><li style="list-style-type:disc">Rocket design &amp; stability analysis (OpenRocket)</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8089-aed4-f87918f8290e" class="bulleted-list"><li style="list-style-type:disc">CAD modeling &amp; 3D printing (Autodesk, custom parts, couplers, mounts)</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-804e-a0ba-e9a90ef73fcb" class="bulleted-list"><li style="list-style-type:disc">Recovery systems engineering (dual deployment, parachute sizing, shock cord design)</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-801a-ae11-c80017975afb" class="bulleted-list"><li style="list-style-type:disc">Avionics &amp; telemetry integration (altimeters, GPS trackers, data logging)</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8081-abda-d9875a9e221d" class="bulleted-list"><li style="list-style-type:disc">Structural &amp; mechanical systems (staging, bulkheads, motor retention)</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8005-bb23-cb083b256905" class="bulleted-list"><li style="list-style-type:disc">Project documentation &amp; version control (GitHub repos, build logs, analysis)</li></ul></div><div style="display:contents" dir="auto"><h3 id="2735e350-24ce-8081-8e47-d6139c61d07b" class=""><strong>Tools &amp; Software</strong></h3></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-80c5-8e99-d64d0d29c561" class="bulleted-list"><li style="list-style-type:disc">Autodesk Fusion, Onshape, Shapr3d, Blender (CAD)</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-80da-989d-db1d8a349faa" class="bulleted-list"><li style="list-style-type:disc">OpenRocket (flight simulations)</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-80af-89c8-c4783676db7b" class="bulleted-list"><li style="list-style-type:disc">CFD basics (aerodynamic modeling, BARAM-mesh, BARAM-flow)</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-80cb-9ddf-e0917ff85d29" class="bulleted-list"><li style="list-style-type:disc">3D printing (Ender, PrusaSlicer)</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8020-8aa7-e0715a1205a5" class="bulleted-list"><li style="list-style-type:disc">Electronics (Arduino, Adafruit boards)</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-80c1-8cf0-e84d3e5838ed" class="bulleted-list"><li style="list-style-type:disc">Programming (Python for data analysis, Arduino/C for embedded systems)</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8076-aecf-fae2d92c6041" class="bulleted-list"><li style="list-style-type:disc">Git &amp; GitHub (for version control and documentation)</li></ul></div><div style="display:contents" dir="auto"><p id="2735e350-24ce-803d-8dc6-dd1556026a48" class="">
+</p></div><div style="display:contents" dir="auto"><div id="2735e350-24ce-8085-9188-f0e7d85979c1" class="column-list"><div style="display:contents" dir="auto"><div id="2735e350-24ce-80a9-b4c6-c380a5618805" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="2735e350-24ce-80cf-b7bf-cbcb379966d0" class="image"><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Screenshot_2025-09-18_at_18.18.47.png"><img style="width:528px" src="Trajectory%20-%20A%20Rocket%20Portfolio/Screenshot_2025-09-18_at_18.18.47.png"/></a><figcaption>This is a simulation of the “Bloodhawk” rocket, on an F50 engine</figcaption></figure></div></div></div><div style="display:contents" dir="auto"><div id="2735e350-24ce-80d7-86db-c35ba93a204b" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="2735e350-24ce-800c-b6ef-e3516f1e7cff" class="image"><a href="Trajectory%20-%20A%20Rocket%20Portfolio/Screenshot_2025-09-18_at_18.24.36.png"><img style="width:480px" src="Trajectory%20-%20A%20Rocket%20Portfolio/Screenshot_2025-09-18_at_18.24.36.png"/></a><figcaption>3D CAD models of the payload system of a BT70 rocket, about to be sliced</figcaption></figure></div></div></div></div></div><div style="display:contents" dir="auto"><h1 id="2695e350-24ce-81af-8180-d1feb7e433d4" class="block-color-teal_background">Flagship Projects ⌘</h1></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-80f3-b742-d5de7c50869e" class="toggle"><li><details open=""><summary><strong>Bloodhawk</strong>:</summary><div style="display:contents" dir="auto"><ul id="2735e350-24ce-80db-907b-c1b6a771b0af" class="bulleted-list"><li style="list-style-type:disc">2.2” diameter</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8065-9679-c198022808db" class="bulleted-list"><li style="list-style-type:disc">~ 4ft tall</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8099-a88a-f5592a5192cb" class="bulleted-list"><li style="list-style-type:disc">F50-6 Engine</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8036-b41c-c348734aa785" class="bulleted-list"><li style="list-style-type:disc">Designed for altitudes around 1500 FT, with dual-deployment recovery systems</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8088-b10f-c46fba834a24" class="bulleted-list"><li style="list-style-type:disc">Carry capacity of 400g, first of its generation with most of the rocket being 3D printed</li></ul></div></details></li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8048-bc44-c073ebaf614e" class="toggle"><li><details open=""><summary><strong>Phoenix:</strong></summary><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8091-86f0-e59170d5f765" class="bulleted-list"><li style="list-style-type:disc">2.6” Diameter</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-80c6-a171-d6481106e6b8" class="bulleted-list"><li style="list-style-type:disc">~ 5.5ft tall</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-80c0-af37-da3a2d8fa9ed" class="bulleted-list"><li style="list-style-type:disc">F15-4 Engine</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8058-aba0-cbcf3b3cffb4" class="bulleted-list"><li style="list-style-type:disc">Proved structural viability of 3D printed payload bay, nose cone, fins, and engine housing</li></ul></div></details></li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8049-b2bc-df3da704f972" class="toggle"><li><details open=""><summary><strong>Night Fury:</strong></summary><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8082-9eab-de04603ea80e" class="bulleted-list"><li style="list-style-type:disc">1.9” Diameter</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8030-b847-faa783163dd6" class="bulleted-list"><li style="list-style-type:disc">~ 4ft tall</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-80c4-95fc-df88e45daa80" class="bulleted-list"><li style="list-style-type:disc">E16-6 Engine</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8040-b22f-f3f61dc7457a" class="bulleted-list"><li style="list-style-type:disc">Served as a foundation for starting rocketry, featured a two-staging system</li></ul></div></details></li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8023-b285-fa0d700cbc2e" class="toggle"><li><details open=""><summary><strong>Moon Lander</strong></summary><div style="display:contents" dir="auto"><ul id="2735e350-24ce-809a-8c1d-daf1ea8d83b9" class="bulleted-list"><li style="list-style-type:disc">2.1” Diameter</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8004-b42d-fa0f835de50f" class="bulleted-list"><li style="list-style-type:disc">~ 4.5ft tall</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-801b-bd18-c63edcd7ddc8" class="bulleted-list"><li style="list-style-type:disc">E16-6 or D12-5 Engine</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-80b6-8c65-ed8223ff1420" class="bulleted-list"><li style="list-style-type:disc">First of its kind to feature a custom flight computer system, with raspberry pi and arduino computers</li></ul></div></details></li></ul></div><div style="display:contents" dir="auto"><hr id="2735e350-24ce-80ed-b38a-ff60bb289e64"/></div><div style="display:contents" dir="auto"><p id="2735e350-24ce-8041-bb0d-f276871dea60" class="">Future Rockets:</p></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-80f5-a58f-ffe413c142be" class="toggle"><li><details open=""><summary><strong>Stratos:</strong></summary><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8054-b589-d543d580cb75" class="bulleted-list"><li style="list-style-type:disc">2.6” Diameter</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-80c3-8363-ea38212ed70d" class="bulleted-list"><li style="list-style-type:disc">~ 6ft tall</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8045-bef5-e4421c0c9b53" class="bulleted-list"><li style="list-style-type:disc">Advanced flight computer, with cut-outs for a camera in fuselage</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-80a8-8cf9-dc237463f2fc" class="bulleted-list"><li style="list-style-type:disc">Tri-engine layout, providing extra power and height</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-802e-9075-e33e5d97abc4" class="bulleted-list"><li style="list-style-type:disc">Sensors that detect if the rocket is green to launch, as in proximity sensors or other onboard cameras</li></ul></div></details></li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8024-a967-d882e9962d41" class="toggle"><li><details open=""><summary><strong>Tempest:</strong></summary><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8082-b11c-d14d815f3b6b" class="bulleted-list"><li style="list-style-type:disc">2” Diameter</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-80ef-936b-f38920896ff4" class="bulleted-list"><li style="list-style-type:disc">~ 4.5ft tall</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-80e7-a31e-d870d99f422b" class="bulleted-list"><li style="list-style-type:disc">New rotating forward canard system (active flight adjustments), designed to help stabilize flight</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8097-bf95-d1ef48f312b7" class="bulleted-list"><li style="list-style-type:disc">Latest and greatest flight computer</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-809a-9c0d-e0e5b7c25b6d" class="bulleted-list"><li style="list-style-type:disc">Entirely 3D printed rocket body</li></ul></div></details></li></ul></div><div style="display:contents" dir="auto"><p id="2a45e350-24ce-8074-8e33-edd44f3e430b" class="">
+</p></div><div style="display:contents" dir="ltr"><figure class="block-color-gray_background callout" style="white-space:pre-wrap;display:flex" id="2895e350-24ce-80db-aaac-f41418208618"><div style="font-size:1.5em"><span class="icon">💡</span></div><div style="width:100%"><div style="display:contents" dir="auto"><p id="2895e350-24ce-80a5-bca6-f2ab63185326" class="">Projects may often be on hold due to school or other events, as of 2025, five rockets are built and launched</p></div></div></figure></div><div style="display:contents" dir="auto"><h1 id="2695e350-24ce-812c-bcb0-ff4db255d2b6" class="block-color-blue_background">Current Focus ⚛︎</h1></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8005-b182-ddf11b7801de" class="bulleted-list"><li style="list-style-type:disc"><strong>Bloodhawk flight testing</strong> — pushing toward consistent 1,000+ ft flights with dual deployment recovery</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-805e-9140-e08d485e3e28" class="bulleted-list"><li style="list-style-type:disc"><strong>CFD Design — </strong>iterating models in the virtual world to test for abnormalities and enhance flight consistency</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8042-b51d-c867a08675a5" class="bulleted-list"><li style="list-style-type:disc"><strong>Avionics integration</strong> — experimenting with dual altimeters and GPS telemetry for redundancy and real-time tracking</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-8010-978e-c36544596fb2" class="bulleted-list"><li style="list-style-type:disc"><strong>3D-printed structural systems</strong> — refining screw-fit couplers and sectioned airframes for stronger, modular builds</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-802e-8c56-dfb31bdd3fae" class="bulleted-list"><li style="list-style-type:disc"><strong>Level 1 certification prep</strong> — designing and simulating rockets to qualify for higher-impulse motors</li></ul></div><div style="display:contents" dir="auto"><ul id="2735e350-24ce-80d5-8f88-f0737d1a346c" class="bulleted-list"><li style="list-style-type:disc"><strong>Future roadmap</strong> — early design work for a mile-high attempt with staged propulsion</li></ul></div><div style="display:contents" dir="auto"><h1 id="2695e350-24ce-8159-8dc2-f5831b18e682" class="block-color-pink_background">Reaching out ☏</h1></div><div style="display:contents" dir="auto"><p id="2695e350-24ce-81c8-aa00-f6d75f4d045d" class="">If you encounter any issues or have questions not covered in this documentation, feel free to contact me at:</p></div><div style="display:contents" dir="auto"><p id="26d5e350-24ce-801b-9f93-fb6620272588" class="block-color-default_background"><strong>Email: goodluckbear@gmail.com</strong></p></div><div style="display:contents" dir="auto"><p id="26d5e350-24ce-80d6-9f17-c868eb617965" class="block-color-default_background"><strong>Phone: 831-246-6329</strong></p></div><div style="display:contents" dir="auto"><p id="2695e350-24ce-8164-8740-c0b55d7d1448" class="">
+</p></div><div style="display:contents" dir="auto"><hr id="2695e350-24ce-812c-9393-ffd2a74ca008"/></div><div style="display:contents" dir="auto"><h1 id="26f5e350-24ce-802d-b1de-cfd0ef5c20ad" class="">Conclusion</h1></div><div style="display:contents" dir="auto"><p id="26f5e350-24ce-803a-95d6-e75f471d51b6" class="">My immediate goal is to earn my NAR Level 1 certification, but in the long term, I’m always looking for opportunities to collaborate and push forward. The sky isn’t the limit — it’s just <mark class="highlight-red_background"><strong>the beginning</strong></mark>.</p></div><div style="display:contents" dir="auto"><p id="26f5e350-24ce-80cc-84ea-fa2229111968" class="">⸻</p></div></div></article><span class="sans" style="font-size:14px;padding-top:2em"></span></body></html>
